@@ -20,7 +20,7 @@ Monitors regulatory requirements and tariffs affecting Babi's products across in
 
 #### USA
 * **U.S. Census Bureau's USA Trade Online** - U.S. import tariffs and trade statistics
-
+e
 #### Global
 * **WTO ePing (SPS & TBT)** - Food safety and technical barrier notifications
   * Tracks regulations on food, packaging, additives, labeling across countries
