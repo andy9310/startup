@@ -1,0 +1,40 @@
+{
+  "KOH Coconut": {
+    "websites": [
+      "https://www.kohcoconut.com/home-usa",
+      "https://www.kohcoconutworldwide.com"
+    ],
+    "target_countries": [
+      "Taiwan",
+      "Ireland",
+      "Guam",
+      "China",
+      "Hong Kong",
+      "United States"
+    ],
+    "description": "Truly 100% coconut water from Thailand."
+  },
+  "VIVALOE": {
+    "websites": [
+      "https://www.vivaloeworldwide.com"
+    ],
+    "target_countries": [
+      "Canada",
+      "Cambodia",
+      "United States",
+      "Western United States",
+      "Central Canada"
+    ],
+    "description": "Great tasting Aloe Vera drinks with real Aloe Vera (plant), unlike many competitors that use artificial Aloe vera or powder."
+  },
+  "NOYU Teas": {
+    "websites": [
+      "https://www.noyuteasworldwide.com"
+    ],
+    "target_countries": [
+      "Taiwan",
+      "United States"
+    ],
+    "description": "This is 3 or 4 different functional teas, with new products including Taiwan bubble tea targeted towards western consumers."
+  }
+}

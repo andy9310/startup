@@ -1,63 +1,69 @@
-# Web Crawler System for Babi Corporation
+# Babi Product Intelligence System
 
-This project provides Python web crawlers for extracting trade policy, tariff, and regulatory information for Babi's beverage products:
-## auto llm extraction 
+Automated scraping system for extracting product ingredient data and related policy/tariff information for Babi's beverage brands.
 
 ## Products
 - **KOH Coconut** - 100% coconut water from Thailand
 - **VIVALOE** - Aloe Vera drinks with real Aloe Vera  
 - **NOYU Teas** - Functional teas and bubble tea
 
-## Scraper Modules
-
-### 1. Trade Policy & Tariff Scraper
-Located in: `trade_policy_scraper.py`, `trade_policy_notebook.py`
-
-Monitors regulatory requirements and tariffs affecting Babi's products across international markets.
-
-## Data Sources
-
-### Policy & Tariff Data (Implemented)
-
-#### USA
-* **U.S. Census Bureau's USA Trade Online** - U.S. import tariffs and trade statistics
-e
-#### Global
-* **WTO ePing (SPS & TBT)** - Food safety and technical barrier notifications
-  * Tracks regulations on food, packaging, additives, labeling across countries
-* **World Bank WITS (UNCTAD TRAINS)** - Global tariff and non-tariff measures
-* **WTO Tariff & Trade Data** - Official tariff schedules and import data
-
-### Trade Intelligence Data (Future)
-* Panjiva (S&P Global)
-* ImportGenius
-* Piers (IHS Markit)
-* Volza
-* Trademap (ITC)
-
 ## Quick Start
 
-### Trade Policy Scraper
+```powershell
+cd scraper
+pip install -r requirements.txt
 
-```bash
-# 1. Upload files to Databricks DBFS
-dbfs cp trade_policy_schema.py dbfs:/FileStore/babi_scraper/
-dbfs cp trade_policy_scraper.py dbfs:/FileStore/babi_scraper/
+# Set your OpenAI API key
+$env:OPENAI_API_KEY = "your-key-here"
 
-# 2. Create cluster (Runtime 13.3 LTS, 2-4 workers)
-# 3. Install libraries: beautifulsoup4, requests, lxml
-# 4. Create notebook from trade_policy_notebook.py
-# 5. Run all cells
+# Run the scraper (LLM auto-extracts config from Brand.md)
+python main.py --brand-file ../Brand.md
 ```
 
-### Output
-- **Delta Tables**: `babi_sps_tbt_notifications`, `babi_tariff_rates`
-- **CSV Exports**: Tariff summaries, high-priority regulatory alerts
+Results saved to `scraper/output/`
+
+See **[scraper/README.md](scraper/README.md)** for full documentation.
+
+## Scraper Workflow
+
+### Phase 0: LLM Configuration (Automatic)
+🤖 GPT analyzes `Brand.md` and extracts:
+- Brand names (KOH Coconut, VIVALOE, NOYU Teas)
+- Website URLs (all sites per brand)
+- Target countries (current + expansion markets)
+- Product descriptions
+
+**No manual configuration needed!** Just update Brand.md.
+
+### Phase 1: Product Data Scraping
+🕷️ Scrapes all configured websites:
+- https://www.kohcoconut.com/home-usa
+- https://www.kohcoconutworldwide.com
+- https://www.vivaloeworldwide.com
+- https://www.noyuteasworldwide.com
+
+**Extracts**: Product names, **ingredients**, descriptions, volumes
+
+### Phase 2: Policy & Tariff Data
+📊 Based on extracted ingredients, searches:
+- **WTO ePing** - Food safety regulations (SPS/TBT notifications)
+- **World Bank WITS** - Global tariff data
+- **WTO Tariff Database** - Official tariff schedules
+
+**For markets**: Automatically uses target countries from Brand.md
+
+## Output Files
+
+- `product_config.json` - **LLM-extracted configuration** (cached)
+- `products.json` / `products.csv` - Product ingredient data
+- `policy_notifications.csv` - Food safety regulations
+- `tariffs.csv` - Tariff rates by country
+- `policy_data.json` - Complete policy dataset
 
 ## Documentation
 
-- **[Trade Policy Scraper Guide](TRADE_POLICY_README.md)** - Complete documentation
-- **[Brand Information](Brand.md)** - Babi's products and markets
+- **[scraper/README.md](scraper/README.md)** - Complete scraper documentation
+- **[Brand.md](Brand.md)** - Babi's products and markets
 
 ## Key Features
 
@@ -100,23 +106,19 @@ dbfs cp trade_policy_scraper.py dbfs:/FileStore/babi_scraper/
 - **Cambodia** - Existing VIVALOE market
 - **Guam** - Existing KOH market
 
-## Files
+## Project Structure
 
-### Core Scraper
-- `trade_policy_schema.py` - Data schemas and configurations
-- `trade_policy_scraper.py` - Scraping engine for Databricks
-- `trade_policy_notebook.py` - Databricks notebook workflow
-
-### Legacy/Reference
-- `databricks_schema.py` - Partner/distributor schemas (archived)
-- `databricks_scraper.py` - Partner scraper (archived)
-- `web_crawler_utils.py` - General web scraping utilities
-- `crawler.py` - Example crawler implementation
-
-### Documentation
-- `TRADE_POLICY_README.md` - Trade policy scraper guide
-- `Brand.md` - Babi company and product information
-- `requirements_databricks.txt` - Python dependencies
+```
+startup/
+├── scraper/
+│   ├── main.py              # Main scraper (use this!)
+│   ├── requirements.txt     # Dependencies
+│   ├── README.md           # Full documentation
+│   └── output/             # Generated data
+├── Brand.md                # Product information
+├── README.md               # This file
+└── (legacy files for reference)
+```
 
 ## License
 

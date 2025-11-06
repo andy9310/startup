@@ -1,0 +1,285 @@
+{
+  "KOH Coconut_https://www.kohcoconut.com/home-usa": {
+    "https://www.kohcoconut.com/faq": {
+      "source_url": "https://www.kohcoconut.com/faq",
+      "found_keywords": [
+        "fat"
+      ],
+      "pdf_links": [],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.kohcoconut.com/product-page/non-dairy-coconut-milk-1l-33-8oz-tetra-pak": {
+      "source_url": "https://www.kohcoconut.com/product-page/non-dairy-coconut-milk-1l-33-8oz-tetra-pak",
+      "found_keywords": [
+        "vitamin"
+      ],
+      "pdf_links": [],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.kohcoconut.com/product-page/酷椰嶼椰子西瓜汁-1l": {
+      "source_url": "https://www.kohcoconut.com/product-page/酷椰嶼椰子西瓜汁-1l",
+      "found_keywords": [
+        "ingredient",
+        "ingredients"
+      ],
+      "pdf_links": [],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.kohcoconut.com/product-page/koh-coconut-100-100-coconut-water-500ml-16-9oz-pet": {
+      "source_url": "https://www.kohcoconut.com/product-page/koh-coconut-100-100-coconut-water-500ml-16-9oz-pet",
+      "found_keywords": [
+        "ingredient",
+        "calories",
+        "fat"
+      ],
+      "pdf_links": [],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.kohcoconut.com/product-page/100-coconut-water-250ml-8-45oz-tetra-pak": {
+      "source_url": "https://www.kohcoconut.com/product-page/100-coconut-water-250ml-8-45oz-tetra-pak",
+      "found_keywords": [
+        "ingredient",
+        "calories",
+        "fat"
+      ],
+      "pdf_links": [],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.kohcoconut.com/product-page/100-coconut-water-1l-33-8oz-tetra-pak": {
+      "source_url": "https://www.kohcoconut.com/product-page/100-coconut-water-1l-33-8oz-tetra-pak",
+      "found_keywords": [
+        "ingredient",
+        "calories",
+        "fat"
+      ],
+      "pdf_links": [],
+      "nutritional_info": null,
+      "ingredients_info": null
+    }
+  },
+  "VIVALOE_https://www.vivaloeworldwide.com": {
+    "https://www.vivaloeworldwide.com": {
+      "source_url": "https://www.vivaloeworldwide.com",
+      "found_keywords": [
+        "tech info"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Newsletter/FAQ/Tech Info.",
+          "type": "link"
+        },
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Tech Info",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.vivaloeworldwide.com/what-s-all-about": {
+      "source_url": "https://www.vivaloeworldwide.com/what-s-all-about",
+      "found_keywords": [
+        "ingredient",
+        "ingredients",
+        "tech info"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Newsletter/FAQ/Tech Info.",
+          "type": "link"
+        },
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Tech Info",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.vivaloeworldwide.com/products": {
+      "source_url": "https://www.vivaloeworldwide.com/products",
+      "found_keywords": [
+        "tech info"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Newsletter/FAQ/Tech Info.",
+          "type": "link"
+        },
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Tech Info",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.vivaloeworldwide.com/faq-tech-info": {
+      "source_url": "https://www.vivaloeworldwide.com/faq-tech-info",
+      "found_keywords": [
+        "nutrition",
+        "nutritional",
+        "tech info",
+        "technical"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Newsletter/FAQ/Tech Info.",
+          "type": "link"
+        },
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Tech Info",
+          "type": "link"
+        },
+        {
+          "url": "https://www.vivaloeworldwide.com/_files/ugd/e0680d_43f91edc42b04be08de153d5cb1b6e42.pdf",
+          "text": "Technical & Loading Info",
+          "type": "pdf"
+        },
+        {
+          "url": "https://www.vivaloeworldwide.com/_files/ugd/e0680d_0c103dcd2649489f8460e6a20e3be92f.pdf",
+          "text": "Ingrediens & Nutritional Info",
+          "type": "pdf"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.vivaloeworldwide.com/where-we-are": {
+      "source_url": "https://www.vivaloeworldwide.com/where-we-are",
+      "found_keywords": [
+        "tech info"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Newsletter/FAQ/Tech Info.",
+          "type": "link"
+        },
+        {
+          "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+          "text": "Tech Info",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    }
+  },
+  "NOYU Teas_https://www.noyuteasworldwide.com": {
+    "https://www.noyuteasworldwide.com": {
+      "source_url": "https://www.noyuteasworldwide.com",
+      "found_keywords": [
+        "technical"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.noyuteasworldwide.com/technical-info",
+          "text": "TECHNICAL INFO",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.noyuteasworldwide.com/tea-of-joy": {
+      "source_url": "https://www.noyuteasworldwide.com/tea-of-joy",
+      "found_keywords": [
+        "technical"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.noyuteasworldwide.com/technical-info",
+          "text": "TECHNICAL INFO",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.noyuteasworldwide.com/noyufunctional": {
+      "source_url": "https://www.noyuteasworldwide.com/noyufunctional",
+      "found_keywords": [
+        "calories",
+        "vitamin",
+        "technical"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.noyuteasworldwide.com/technical-info",
+          "text": "TECHNICAL INFO",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.noyuteasworldwide.com/noyucraft": {
+      "source_url": "https://www.noyuteasworldwide.com/noyucraft",
+      "found_keywords": [
+        "technical"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.noyuteasworldwide.com/technical-info",
+          "text": "TECHNICAL INFO",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.noyuteasworldwide.com/noyupure": {
+      "source_url": "https://www.noyuteasworldwide.com/noyupure",
+      "found_keywords": [
+        "technical"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.noyuteasworldwide.com/technical-info",
+          "text": "TECHNICAL INFO",
+          "type": "link"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    },
+    "https://www.noyuteasworldwide.com/technical-info": {
+      "source_url": "https://www.noyuteasworldwide.com/technical-info",
+      "found_keywords": [
+        "nutrition",
+        "ingredient",
+        "ingredients",
+        "technical",
+        "facts"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.noyuteasworldwide.com/technical-info",
+          "text": "TECHNICAL INFO",
+          "type": "link"
+        },
+        {
+          "url": "https://www.noyuteasworldwide.com/_files/ugd/e0680d_70588e65c7fc4fc19827597ae40e07e8.pdf",
+          "text": "NUTRITION FACTS & INGREDIENTS",
+          "type": "pdf"
+        }
+      ],
+      "nutritional_info": null,
+      "ingredients_info": null
+    }
+  }
+}

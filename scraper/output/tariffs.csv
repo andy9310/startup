@@ -1,0 +1,31 @@
+﻿source,hs_code,product_type,country,tariff_rate,tariff_type,effective_date,notes
+Hong Kong Customs,2009.89,coconut_water,Hong Kong,0%,Free Port,2025-11-06T11:54:55.680528+00:00,Hong Kong is a free port with no tariffs on most imported goods
+Manual Lookup Required,2009.89,coconut_water,Western United States,N/A,N/A,2025-11-06T11:54:57.081166+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Manual Lookup Required,2009.89,coconut_water,Guam,N/A,N/A,2025-11-06T11:54:58.036136+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Manual Lookup Required,2009.89,coconut_water,Canada,N/A,N/A,2025-11-06T11:54:59.663556+00:00,API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html
+Taiwan Customs Reference,2009.89,coconut_water,Taiwan,20-25%,General (Estimated),2025-11-06T11:55:02.713527+00:00,Typical rate for HS 2009. Verify at https://portal.sw.nat.gov.tw/
+China Customs Reference,2009.89,coconut_water,China,15-30%,MFN (Estimated),2025-11-06T11:55:04.379902+00:00,Typical range for HS 2009. Verify at http://english.customs.gov.cn/
+Manual Lookup Required,2009.89,coconut_water,Ireland,N/A,N/A,2025-11-06T11:55:06.036064+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Cambodia Customs Reference,2009.89,coconut_water,Cambodia,7-15%,MFN (Estimated),2025-11-06T11:55:09.101703+00:00,Typical rate for HS 2009. Verify at https://atr.asean.org/
+Manual Lookup Required,2009.89,coconut_water,Central Canada,N/A,N/A,2025-11-06T11:55:10.710492+00:00,API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html
+Manual Lookup Required,2009.89,coconut_water,United States,N/A,N/A,2025-11-06T11:55:11.720450+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Hong Kong Customs,2009.89,non_dairy_coconut_milk,Hong Kong,0%,Free Port,2025-11-06T11:55:12.740213+00:00,Hong Kong is a free port with no tariffs on most imported goods
+Manual Lookup Required,2009.89,non_dairy_coconut_milk,Western United States,N/A,N/A,2025-11-06T11:55:13.689610+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Manual Lookup Required,2009.89,non_dairy_coconut_milk,Guam,N/A,N/A,2025-11-06T11:55:14.681752+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Manual Lookup Required,2009.89,non_dairy_coconut_milk,Canada,N/A,N/A,2025-11-06T11:55:16.427384+00:00,API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html
+Taiwan Customs Reference,2009.89,non_dairy_coconut_milk,Taiwan,20-25%,General (Estimated),2025-11-06T11:55:19.409417+00:00,Typical rate for HS 2009. Verify at https://portal.sw.nat.gov.tw/
+Manual Lookup Required,2009.89,non_dairy_coconut_milk,China,N/A,N/A,2025-11-06T11:55:38.353982+00:00,API not available. Check manually at: http://english.customs.gov.cn/
+Manual Lookup Required,2009.89,non_dairy_coconut_milk,Ireland,N/A,N/A,2025-11-06T11:55:39.893929+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Cambodia Customs Reference,2009.89,non_dairy_coconut_milk,Cambodia,7-15%,MFN (Estimated),2025-11-06T11:55:41.588754+00:00,Typical rate for HS 2009. Verify at https://atr.asean.org/
+Manual Lookup Required,2009.89,non_dairy_coconut_milk,Central Canada,N/A,N/A,2025-11-06T11:55:43.861867+00:00,API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html
+Manual Lookup Required,2009.89,non_dairy_coconut_milk,United States,N/A,N/A,2025-11-06T11:55:44.856094+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Hong Kong Customs,2202.99,aloe_drinks,Hong Kong,0%,Free Port,2025-11-06T11:55:45.894853+00:00,Hong Kong is a free port with no tariffs on most imported goods
+Manual Lookup Required,2202.99,aloe_drinks,Western United States,N/A,N/A,2025-11-06T11:55:46.846551+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Manual Lookup Required,2202.99,aloe_drinks,Guam,N/A,N/A,2025-11-06T11:55:47.900555+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Manual Lookup Required,2202.99,aloe_drinks,Canada,N/A,N/A,2025-11-06T11:55:49.513391+00:00,API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html
+Taiwan Customs Reference,2202.99,aloe_drinks,Taiwan,20%,General (Estimated),2025-11-06T11:55:52.394296+00:00,Typical rate for HS 2202. Verify at https://portal.sw.nat.gov.tw/
+China Customs Reference,2202.99,aloe_drinks,China,15-20%,MFN (Estimated),2025-11-06T11:56:04.622584+00:00,Typical range for HS 2202. Verify at http://english.customs.gov.cn/
+Manual Lookup Required,2202.99,aloe_drinks,Ireland,N/A,N/A,2025-11-06T11:56:06.390887+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm
+Cambodia Customs Reference,2202.99,aloe_drinks,Cambodia,7-15%,MFN (Estimated),2025-11-06T11:56:09.381961+00:00,Typical rate for HS 2202. Verify at https://atr.asean.org/
+Manual Lookup Required,2202.99,aloe_drinks,Central Canada,N/A,N/A,2025-11-06T11:56:10.994503+00:00,API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html
+Manual Lookup Required,2202.99,aloe_drinks,United States,N/A,N/A,2025-11-06T11:56:12.033393+00:00,API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm

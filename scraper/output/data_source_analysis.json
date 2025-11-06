@@ -1,0 +1,59 @@
+{
+  "target_countries": [
+    "United States",
+    "Canada",
+    "Ireland",
+    "Guam",
+    "China",
+    "Hong Kong",
+    "Cambodia"
+  ],
+  "product_categories": [
+    "coconut water",
+    "aloe vera beverages",
+    "functional teas"
+  ],
+  "key_ingredients_to_track": [
+    "coconut water",
+    "aloe vera",
+    "tea"
+  ],
+  "suggested_data_sources": [
+    {
+      "type": "competitor_products",
+      "reason": "analyze ingredients and positioning",
+      "examples": [
+        "https://www.coconutwater.com",
+        "https://www.aloeveradrinks.com",
+        "https://www.teas.com"
+      ]
+    },
+    {
+      "type": "distributor_directory",
+      "reason": "find partners",
+      "examples": [
+        "https://www.thomasnet.com",
+        "https://www.wholesaledistributors.com",
+        "https://www.fooddistributors.com"
+      ]
+    },
+    {
+      "type": "regulatory_compliance",
+      "reason": "understand market regulations",
+      "examples": [
+        "https://www.fda.gov",
+        "https://www.cfsan.fda.gov",
+        "https://www.efsa.europa.eu"
+      ]
+    },
+    {
+      "type": "industry_reports",
+      "reason": "gather market data and trends",
+      "examples": [
+        "https://www.statista.com",
+        "https://www.ibisworld.com",
+        "https://www.marketresearch.com"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-## Brand 
+# Brand 
 Information about the following 3 Brands, which are the targets of our sales developer
 
 ### KOH Coconut - 
@@ -28,7 +28,7 @@ This brand can be your least priority to start finding potential leads for. I wa
 The new product I am most excited about is the Taiwan bubble tea that will be targeted towards western consumers. I tasted the product and it's really good. We are finishing the label design, and I will send you more information as it becomes available. 
 Official Site: https://www.noyuteasworldwide.com
 
-## Preferences or priorities regarding continents or regions where you would like to find partners for those products
+# Preferences or priorities regarding continents or regions where you would like to find partners for those products
 
 - North America, with a strong focus on the United States and Canada.
 BABI has recently leased a warehouse in Sacramento, California, allowing for better flexibility and cost-efficiency by importing directly and holding stock in Northern California.
