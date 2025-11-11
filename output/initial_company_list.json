@@ -1,0 +1,234 @@
+{
+  "industry": "beverage industry",
+  "search_criteria": {
+    "product_categories": [
+      "coconut water",
+      "aloe vera drinks",
+      "functional beverages"
+    ],
+    "target_regions": [
+      "United States",
+      "Canada",
+      "Europe",
+      "Asia"
+    ],
+    "company_types": [
+      "manufacturer",
+      "brand",
+      "distributor",
+      "retailer"
+    ]
+  },
+  "companies": [
+    {
+      "name": "Zico Coconut Water",
+      "company_type": "brand",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.zico.com",
+      "products_url": "https://www.zico.com/products",
+      "description": "Zico is a well-known brand of coconut water in the U.S. market, offering a variety of flavors and products.",
+      "relevance_score": 9
+    },
+    {
+      "name": "Alo Drink",
+      "company_type": "brand",
+      "product_category": "aloe vera drinks",
+      "region": "United States",
+      "website": "https://www.alodrink.com",
+      "products_url": "https://www.alodrink.com/products",
+      "description": "Alo Drink specializes in aloe vera beverages and is a popular choice among health-conscious consumers.",
+      "relevance_score": 9
+    },
+    {
+      "name": "Coco Libre",
+      "company_type": "brand",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.cocolibre.com",
+      "products_url": "https://www.cocolibre.com/products",
+      "description": "Coco Libre offers organic coconut water and is known for its commitment to quality and sustainability.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Vita Coco",
+      "company_type": "brand",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.vitacoco.com",
+      "products_url": "https://www.vitacoco.com/products",
+      "description": "Vita Coco is one of the leading coconut water brands in the U.S., known for its wide distribution and variety of flavors.",
+      "relevance_score": 10
+    },
+    {
+      "name": "Aloe Gloe",
+      "company_type": "brand",
+      "product_category": "aloe vera drinks",
+      "region": "United States",
+      "website": "https://www.aloegloe.com",
+      "products_url": "https://www.aloegloe.com/products",
+      "description": "Aloe Gloe offers organic aloe vera drinks and is focused on health and wellness.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Coconut Collaborative",
+      "company_type": "brand",
+      "product_category": "coconut water",
+      "region": "Europe",
+      "website": "https://www.coconutcollaborative.co.uk",
+      "products_url": "https://www.coconutcollaborative.co.uk/products",
+      "description": "A UK-based brand that offers coconut-based products, including coconut water and desserts.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Aloe Vera of America",
+      "company_type": "manufacturer",
+      "product_category": "aloe vera drinks",
+      "region": "United States",
+      "website": "https://www.aloeveraofamerica.com",
+      "products_url": "https://www.aloeveraofamerica.com/products",
+      "description": "Aloe Vera of America produces a range of aloe vera products, including drinks and supplements.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Tropical Oasis",
+      "company_type": "brand",
+      "product_category": "functional beverages",
+      "region": "United States",
+      "website": "https://www.tropicaloasis.com",
+      "products_url": "https://www.tropicaloasis.com/products",
+      "description": "Tropical Oasis offers a variety of health-focused beverages, including aloe vera and coconut water.",
+      "relevance_score": 6
+    },
+    {
+      "name": "Naked Juice",
+      "company_type": "brand",
+      "product_category": "functional beverages",
+      "region": "United States",
+      "website": "https://www.nakedjuice.com",
+      "products_url": "https://www.nakedjuice.com/products",
+      "description": "Naked Juice offers a range of smoothies and functional beverages, appealing to health-conscious consumers.",
+      "relevance_score": 5
+    },
+    {
+      "name": "Coconut Water Company",
+      "company_type": "distributor",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.coconutwatercompany.com",
+      "products_url": "https://www.coconutwatercompany.com/products",
+      "description": "A distributor specializing in coconut water products, providing a variety of brands to retailers.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Aloe Vera Company",
+      "company_type": "distributor",
+      "product_category": "aloe vera drinks",
+      "region": "Canada",
+      "website": "https://www.aloeveracompany.com",
+      "products_url": "https://www.aloeveracompany.com/products",
+      "description": "A Canadian distributor focused on aloe vera products, serving various retail channels.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Health-Ade Kombucha",
+      "company_type": "brand",
+      "product_category": "functional beverages",
+      "region": "United States",
+      "website": "https://www.health-ade.com",
+      "products_url": "https://www.health-ade.com/products",
+      "description": "Health-Ade specializes in kombucha but also offers functional beverages that appeal to health-conscious consumers.",
+      "relevance_score": 5
+    },
+    {
+      "name": "Brew Dr. Kombucha",
+      "company_type": "brand",
+      "product_category": "functional beverages",
+      "region": "United States",
+      "website": "https://www.brewdrkombucha.com",
+      "products_url": "https://www.brewdrkombucha.com/products",
+      "description": "Brew Dr. Kombucha offers a variety of kombucha flavors and is popular in the health beverage market.",
+      "relevance_score": 5
+    },
+    {
+      "name": "Coco & Co.",
+      "company_type": "brand",
+      "product_category": "coconut water",
+      "region": "Europe",
+      "website": "https://www.cocoandco.com",
+      "products_url": "https://www.cocoandco.com/products",
+      "description": "A European brand offering premium coconut water products, focusing on quality and taste.",
+      "relevance_score": 6
+    },
+    {
+      "name": "Aloe Vera Juice Co.",
+      "company_type": "manufacturer",
+      "product_category": "aloe vera drinks",
+      "region": "United States",
+      "website": "https://www.aloeverajuiceco.com",
+      "products_url": "https://www.aloeverajuiceco.com/products",
+      "description": "A manufacturer of aloe vera juice and drinks, catering to health-focused consumers.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Functional Beverage Company",
+      "company_type": "distributor",
+      "product_category": "functional beverages",
+      "region": "Canada",
+      "website": "https://www.functionalbeverageco.com",
+      "products_url": "https://www.functionalbeverageco.com/products",
+      "description": "A distributor specializing in functional beverages, including health drinks and wellness products.",
+      "relevance_score": 6
+    },
+    {
+      "name": "Pure Coconut Water",
+      "company_type": "brand",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.purecoconutwater.com",
+      "products_url": "https://www.purecoconutwater.com/products",
+      "description": "A brand offering pure coconut water, focusing on natural and organic products.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Aloe Vera International",
+      "company_type": "distributor",
+      "product_category": "aloe vera drinks",
+      "region": "Europe",
+      "website": "https://www.aloeverainternational.com",
+      "products_url": "https://www.aloeverainternational.com/products",
+      "description": "A distributor of aloe vera products across Europe, serving various retail and food service channels.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Tropical Sun Foods",
+      "company_type": "distributor",
+      "product_category": "coconut water",
+      "region": "United Kingdom",
+      "website": "https://www.tropicalsunfoods.com",
+      "products_url": "https://www.tropicalsunfoods.com/products",
+      "description": "A distributor of tropical food and beverage products, including coconut water, in the UK.",
+      "relevance_score": 6
+    },
+    {
+      "name": "Coco Joy",
+      "company_type": "brand",
+      "product_category": "coconut water",
+      "region": "Australia",
+      "website": "https://www.cocojoy.com.au",
+      "products_url": "https://www.cocojoy.com.au/products",
+      "description": "An Australian brand offering coconut water and coconut-based products, expanding into international markets.",
+      "relevance_score": 5
+    },
+    {
+      "name": "Aloe Vera World",
+      "company_type": "brand",
+      "product_category": "aloe vera drinks",
+      "region": "Global",
+      "website": "https://www.aloeveraworld.com",
+      "products_url": "https://www.aloeveraworld.com/products",
+      "description": "A global brand offering a wide range of aloe vera products, including drinks and supplements.",
+      "relevance_score": 6
+    }
+  ]
+}

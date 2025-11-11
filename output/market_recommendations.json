@@ -1,0 +1,185 @@
+{
+  "potential_buyers": [
+    {
+      "name": "UNFI",
+      "type": "distributor",
+      "region": "United States",
+      "website": "https://www.unfi.com",
+      "products_url": "https://www.unfi.com/products",
+      "reason": "UNFI is a leading distributor of natural and organic foods, making them a strong candidate for coconut water and aloe vera drinks.",
+      "relevance_score": 10
+    },
+    {
+      "name": "KeHE Distributors",
+      "type": "distributor",
+      "region": "United States",
+      "website": "https://www.kehe.com",
+      "products_url": "https://www.kehe.com/products",
+      "reason": "KeHE specializes in natural and organic products and has a strong presence in the health food sector.",
+      "relevance_score": 10
+    },
+    {
+      "name": "Whole Foods Market",
+      "type": "retailer",
+      "region": "United States",
+      "website": "https://www.wholefoodsmarket.com",
+      "products_url": "https://www.wholefoodsmarket.com/products",
+      "reason": "Whole Foods is a major retailer of health-focused products, including coconut water and aloe vera drinks.",
+      "relevance_score": 9
+    },
+    {
+      "name": "Sprouts Farmers Market",
+      "type": "retailer",
+      "region": "United States",
+      "website": "https://www.sprouts.com",
+      "products_url": "https://www.sprouts.com/products",
+      "reason": "Sprouts focuses on natural and organic products, making them a good fit for KOH and VIVALOE.",
+      "relevance_score": 9
+    },
+    {
+      "name": "Natural Grocers",
+      "type": "retailer",
+      "region": "United States",
+      "website": "https://www.naturalgrocers.com",
+      "products_url": "https://www.naturalgrocers.com/products",
+      "reason": "Natural Grocers specializes in organic and natural products, aligning well with the brand's offerings.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Horizon Distributors",
+      "type": "distributor",
+      "region": "United States",
+      "website": "https://www.horizondistributors.com",
+      "products_url": "https://www.horizondistributors.com/products",
+      "reason": "Horizon Distributors focuses on health and wellness products, making them a suitable partner for VIVALOE.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Nielsen-Massey Vanillas",
+      "type": "distributor",
+      "region": "United States",
+      "website": "https://www.nielsenmassey.com",
+      "products_url": "https://www.nielsenmassey.com/products",
+      "reason": "They distribute specialty food products and could be a good fit for functional beverages.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Sysco",
+      "type": "distributor",
+      "region": "United States",
+      "website": "https://www.sysco.com",
+      "products_url": "https://www.sysco.com/products",
+      "reason": "Sysco is a major distributor for the HORECA channel, making them a strong candidate for KOH and VIVALOE.",
+      "relevance_score": 9
+    },
+    {
+      "name": "Gordon Food Service",
+      "type": "distributor",
+      "region": "United States",
+      "website": "https://www.gfs.com",
+      "products_url": "https://www.gfs.com/products",
+      "reason": "Gordon Food Service supplies food products to restaurants and could distribute KOH and VIVALOE.",
+      "relevance_score": 8
+    },
+    {
+      "name": "7-Eleven",
+      "type": "retailer",
+      "region": "United States",
+      "website": "https://www.7-eleven.com",
+      "products_url": "https://www.7-eleven.com/products",
+      "reason": "7-Eleven is a major convenience store chain that could carry coconut water and aloe vera drinks.",
+      "relevance_score": 9
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Vita Coco",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.vitacoco.com",
+      "products_url": "https://www.vitacoco.com/products",
+      "reason": "Vita Coco is a leading brand in the coconut water market, directly competing with KOH.",
+      "relevance_score": 10
+    },
+    {
+      "name": "Harmless Harvest",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.harmlessharvest.com",
+      "products_url": "https://www.harmlessharvest.com/products",
+      "reason": "Harmless Harvest offers organic coconut water, making them a direct competitor to KOH.",
+      "relevance_score": 9
+    },
+    {
+      "name": "ALO Drink",
+      "product_category": "aloe vera drinks",
+      "region": "United States",
+      "website": "https://www.alodrink.com",
+      "products_url": "https://www.alodrink.com/products",
+      "reason": "ALO Drink specializes in aloe vera beverages, competing directly with VIVALOE.",
+      "relevance_score": 9
+    },
+    {
+      "name": "Lily of the Desert",
+      "product_category": "aloe vera drinks",
+      "region": "United States",
+      "website": "https://www.lilyofthedesert.com",
+      "products_url": "https://www.lilyofthedesert.com/products",
+      "reason": "Lily of the Desert offers a range of aloe vera products, making them a competitor to VIVALOE.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Health-Ade",
+      "product_category": "functional beverages",
+      "region": "United States",
+      "website": "https://www.health-ade.com",
+      "products_url": "https://www.health-ade.com/products",
+      "reason": "Health-Ade produces functional beverages, which overlaps with NOYU Teas' offerings.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Brew Dr. Kombucha",
+      "product_category": "functional beverages",
+      "region": "United States",
+      "website": "https://www.brewdrkombucha.com",
+      "products_url": "https://www.brewdrkombucha.com/products",
+      "reason": "Brew Dr. Kombucha offers functional drinks, competing with NOYU Teas.",
+      "relevance_score": 7
+    },
+    {
+      "name": "Coco Libre",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.cocolibre.com",
+      "products_url": "https://www.cocolibre.com/products",
+      "reason": "Coco Libre is another player in the coconut water market, competing with KOH.",
+      "relevance_score": 8
+    },
+    {
+      "name": "Zico Coconut Water",
+      "product_category": "coconut water",
+      "region": "United States",
+      "website": "https://www.zico.com",
+      "products_url": "https://www.zico.com/products",
+      "reason": "Zico is a well-known coconut water brand, directly competing with KOH.",
+      "relevance_score": 9
+    }
+  ],
+  "analysis_summary": {
+    "target_regions": [
+      "United States",
+      "Canada",
+      "Europe"
+    ],
+    "product_categories": [
+      "coconut water",
+      "aloe vera drinks",
+      "functional beverages"
+    ],
+    "distribution_priorities": [
+      "Direct retail",
+      "Distributors",
+      "HORECA"
+    ]
+  }
+}

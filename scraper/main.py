@@ -12,10 +12,23 @@ import pandas as pd
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 from openai import OpenAI, AzureOpenAI
-from prompts import EXTRACT_PRODUCT_CONFIG_PROMPT, EXTRACT_INGREDIENTS_PROMPT, DETERMINE_HS_CODES_PROMPT, EXTRACT_PRODUCTS_FROM_LISTING_PROMPT
 
 # Load environment variables
 load_dotenv()
+
+# Load prompts from JSON
+def load_prompts():
+    """Load all prompts from ai_extraction_prompts.json"""
+    prompts_path = os.path.join(os.path.dirname(__file__), "ai_extraction_prompts.json")
+    with open(prompts_path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+PROMPTS = load_prompts()
+EXTRACT_PRODUCT_CONFIG_PROMPT = PROMPTS["EXTRACT_PRODUCT_CONFIG_PROMPT"]
+EXTRACT_INGREDIENTS_PROMPT = PROMPTS["EXTRACT_INGREDIENTS_PROMPT"]
+DETERMINE_HS_CODES_PROMPT = PROMPTS["DETERMINE_HS_CODES_PROMPT"]
+EXTRACT_PRODUCTS_FROM_LISTING_PROMPT = PROMPTS["EXTRACT_PRODUCTS_FROM_LISTING_PROMPT"]
+SEARCH_INDUSTRY_COMPANIES_PROMPT = PROMPTS["SEARCH_INDUSTRY_COMPANIES_PROMPT"]
 
 # OpenAI configuration
 DEFAULT_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
@@ -150,6 +163,53 @@ def determine_hs_codes_with_llm(products, provider="openai"):
         return hs_codes
     else:
         print("  ⚠️  Failed to determine HS codes from LLM")
+        return None
+
+def search_industry_companies(brand_file_path, provider="openai"):
+    """
+    Use LLM to analyze Brand.md and generate a list of companies in the same industry/field
+    Returns a comprehensive company list with names, types, websites, and product URLs
+    """
+    print("\n[LLM] Analyzing Brand.md to search industry companies...")
+    
+    # Read brand file
+    try:
+        with open(brand_file_path, "r", encoding="utf-8") as f:
+            brand_content = f.read()
+    except FileNotFoundError:
+        print(f"  ⚠️  Brand file not found: {brand_file_path}")
+        return None
+    
+    # Build LLM prompt using template from ai_extraction_prompts.py
+    prompt = SEARCH_INDUSTRY_COMPANIES_PROMPT.format(brand_content=brand_content)
+    
+    result = call_llm(prompt, provider=provider)
+    
+    if result and "companies" in result:
+        companies = result["companies"]
+        industry = result.get("industry", "Unknown Industry")
+        search_criteria = result.get("search_criteria", {})
+        
+        print(f"  ✓ Industry: {industry}")
+        print(f"  ✓ Identified {len(companies)} companies in the field")
+        
+        if search_criteria:
+            print(f"\n  Search Criteria:")
+            if "product_categories" in search_criteria:
+                print(f"    - Product Categories: {', '.join(search_criteria['product_categories'][:3])}")
+            if "target_regions" in search_criteria:
+                print(f"    - Target Regions: {', '.join(search_criteria['target_regions'][:3])}")
+        
+        # Display top companies
+        print(f"\n  Top Companies (by relevance):")
+        for company in sorted(companies, key=lambda x: x.get('relevance_score', 0), reverse=True)[:10]:
+            print(f"    - {company.get('name')} ({company.get('company_type')}) - Score: {company.get('relevance_score')}/10")
+            print(f"      Region: {company.get('region')} | Category: {company.get('product_category')}")
+            print(f"      {company.get('website')}")
+        
+        return result
+    else:
+        print("  ⚠️  Failed to get company list from LLM")
         return None
 
 # ========== Product Scraping ==========
@@ -422,6 +482,7 @@ def crawl_product_site(base_url, brand_name, max_pages=30, debug=False, deep_pro
     seen = set()
     found_links = []  # Track all links found for debugging
     nutrition_info_cache = {}  # Store nutrition data found on pages
+    raw_content = []  # Store raw HTML content for each crawled page
     
     with httpx.Client(follow_redirects=True, headers={"User-Agent": USER_AGENT}) as client:
         while queue and len(seen) < max_pages:
@@ -439,6 +500,18 @@ def crawl_product_site(base_url, brand_name, max_pages=30, debug=False, deep_pro
                     if debug:
                         print(f"  [DEBUG] Status {response.status_code} - skipping")
                     continue
+                
+                # Store raw content
+                raw_content.append({
+                    "url": url,
+                    "brand": brand_name,
+                    "status_code": response.status_code,
+                    "content_type": response.headers.get("content-type", "unknown"),
+                    "html_content": response.text,
+                    "content_length": len(response.text),
+                    "scraped_at": datetime.now(timezone.utc).isoformat(),
+                    "response_headers": dict(response.headers)
+                })
                 
                 soup = BeautifulSoup(response.text, "lxml")
                 url_path = urlparse(url).path.lower()
@@ -530,7 +603,8 @@ def crawl_product_site(base_url, brand_name, max_pages=30, debug=False, deep_pro
     
     return {
         "products": products,
-        "nutrition_data": nutrition_info_cache
+        "nutrition_data": nutrition_info_cache,
+        "raw_content": raw_content
     }
 
 def scrape_all_products(product_config, debug=False, deep_probe=True):
@@ -538,6 +612,7 @@ def scrape_all_products(product_config, debug=False, deep_probe=True):
     print("PHASE 1: SCRAPING PRODUCT WEBSITES")
     all_products = []
     all_nutrition_data = {}
+    all_raw_content = []  # Collect all raw HTML content
     
     for brand_name, config in product_config.items():
         websites = config.get("websites", [])
@@ -547,6 +622,7 @@ def scrape_all_products(product_config, debug=False, deep_probe=True):
             # Handle new dict return format
             products = result["products"] if isinstance(result, dict) else result
             nutrition_data = result.get("nutrition_data", {}) if isinstance(result, dict) else {}
+            raw_content = result.get("raw_content", []) if isinstance(result, dict) else []
             
             # Add target countries to each product
             target_countries = config.get("target_countries", [])
@@ -557,10 +633,119 @@ def scrape_all_products(product_config, debug=False, deep_probe=True):
             # Store nutrition data by brand
             if nutrition_data:
                 all_nutrition_data[f"{brand_name}_{website_url}"] = nutrition_data
+            
+            # Collect raw content
+            if raw_content:
+                all_raw_content.extend(raw_content)
     
     return {
         "products": all_products,
-        "nutrition_data": all_nutrition_data
+        "nutrition_data": all_nutrition_data,
+        "raw_content": all_raw_content
+    }
+
+def load_company_list(outdir):
+    """
+    Load initial company list from JSON file
+    Returns dict with companies list, or None if not found
+    """
+    company_list_file = os.path.join(outdir, "initial_company_list.json")
+    
+    if not os.path.exists(company_list_file):
+        return None
+    
+    try:
+        with open(company_list_file, "r", encoding="utf-8") as f:
+            company_list = json.load(f)
+        return company_list
+    except Exception as e:
+        print(f"  ⚠️  Error loading company list: {e}")
+        return None
+
+def scrape_company_list(company_list_data, debug=False, max_per_site=20):
+    """
+    Scrape products from companies in the initial company list
+    
+    Args:
+        company_list_data: Dict with companies list
+        debug: Enable debug output
+        max_per_site: Max pages to scrape per site
+    
+    Returns:
+        Dict with company_products and raw_content
+    """
+    print("\n" + "="*60)
+    print("PHASE 1B: SCRAPING INDUSTRY COMPANY WEBSITES")
+    print("="*60)
+    
+    company_products = []
+    market_raw_content = []  # Collect raw HTML from company scraping
+    
+    # Get companies list
+    companies = company_list_data.get("companies", [])
+    if not companies:
+        print("  ⚠️  No companies found in list")
+        return {
+            "company_products": [],
+            "raw_content": []
+        }
+    
+    print(f"\n[Industry Companies] Scraping {len(companies)} company websites...")
+    
+    # Sort by relevance score (highest first)
+    companies_sorted = sorted(companies, key=lambda x: x.get('relevance_score', 0), reverse=True)
+    
+    # Scrape top companies (limit to 20 for efficiency)
+    for company in companies_sorted[:20]:
+        company_name = company.get("name", "Unknown")
+        products_url = company.get("products_url", "")
+        company_type = company.get("company_type", "")
+        relevance_score = company.get("relevance_score", 0)
+        product_category = company.get("product_category", "")
+        region = company.get("region", "")
+        
+        if not products_url:
+            print(f"  ⚠️  {company_name}: No products URL provided")
+            continue
+        
+        print(f"\n  Scraping {company_name} ({company_type}, score: {relevance_score}/10)")
+        print(f"    URL: {products_url}")
+        print(f"    Category: {product_category} | Region: {region}")
+        
+        try:
+            # Use existing crawl function
+            result = crawl_product_site(
+                products_url,
+                brand_name=company_name,
+                max_pages=max_per_site,
+                debug=debug,
+                deep_probe=False  # Faster scraping for market intel
+            )
+            
+            products = result["products"] if isinstance(result, dict) else result
+            raw_content = result.get("raw_content", []) if isinstance(result, dict) else []
+            
+            # Add company metadata to each product
+            for product in products:
+                product["company_name"] = company_name
+                product["company_type"] = company_type
+                product["product_category"] = product_category
+                product["region"] = region
+                product["relevance_score"] = relevance_score
+                product["data_type"] = "industry_company_product"
+            
+            company_products.extend(products)
+            if raw_content:
+                market_raw_content.extend(raw_content)
+            print(f"    ✓ Scraped {len(products)} products")
+            
+        except Exception as e:
+            print(f"    ⚠️  Error scraping {company_name}: {e}")
+            continue
+    
+    return {
+        "company_products": company_products,
+        "raw_content": market_raw_content
     }
 
 # ========== Policy Data Scraping ==========
@@ -1425,6 +1610,327 @@ def scrape_policy_data(products, product_config, provider="openai", debug=False)
         "hs_codes": hs_codes
     }
 
+# ========== Final Output Generation ==========
+def generate_company_profiles(company_list_data, company_products, own_products):
+    """
+    Generate company_profiles.json with enriched company data
+    Structure: Multiple related tables
+    """
+    print("\n[Generating] Company Profiles...")
+    
+    if not company_list_data:
+        return None
+    
+    companies = company_list_data.get("companies", [])
+    
+    # Table 1: company_basic_info
+    company_basic_info = []
+    for company in companies:
+        company_basic_info.append({
+            "company_id": f"COMP_{companies.index(company) + 1:03d}",
+            "name": company.get("name"),
+            "company_type": company.get("company_type"),
+            "website": company.get("website"),
+            "region": company.get("region"),
+            "industry": company_list_data.get("industry"),
+            "relevance_score": company.get("relevance_score"),
+            "description": company.get("description")
+        })
+    
+    # Table 2: company_fields (product categories)
+    company_fields = []
+    for company in companies:
+        company_id = f"COMP_{companies.index(company) + 1:03d}"
+        company_fields.append({
+            "company_id": company_id,
+            "company_name": company.get("name"),
+            "primary_field": company.get("product_category"),
+            "sub_fields": [company_list_data.get("industry")],
+            "expertise_areas": company_list_data.get("search_criteria", {}).get("product_categories", [])
+        })
+    
+    # Table 3: company_hq (headquarters)
+    company_hq = []
+    for company in companies:
+        company_id = f"COMP_{companies.index(company) + 1:03d}"
+        company_hq.append({
+            "company_id": company_id,
+            "company_name": company.get("name"),
+            "hq_region": company.get("region"),
+            "hq_country": company.get("region", "").split(",")[0].strip() if "," in company.get("region", "") else company.get("region"),
+            "website": company.get("website")
+        })
+    
+    # Table 4: company_products (scraped products)
+    company_products_table = []
+    if company_products:
+        for product in company_products:
+            # Find matching company ID
+            company_name = product.get("company_name")
+            company_id = None
+            for company in companies:
+                if company.get("name") == company_name:
+                    company_id = f"COMP_{companies.index(company) + 1:03d}"
+                    break
+            
+            company_products_table.append({
+                "company_id": company_id,
+                "company_name": company_name,
+                "product_name": product.get("product_name"),
+                "product_url": product.get("url"),
+                "price": product.get("price"),
+                "ingredients": product.get("ingredients"),
+                "description": product.get("description"),
+                "scraped_at": product.get("scraped_at")
+            })
+    
+    # Table 5: company_branches (if available from target regions)
+    company_branches = []
+    for company in companies:
+        company_id = f"COMP_{companies.index(company) + 1:03d}"
+        target_regions = company_list_data.get("search_criteria", {}).get("target_regions", [])
+        for region in target_regions:
+            company_branches.append({
+                "company_id": company_id,
+                "company_name": company.get("name"),
+                "branch_region": region,
+                "is_target_market": True
+            })
+    
+    profiles = {
+        "metadata": {
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "industry": company_list_data.get("industry"),
+            "total_companies": len(companies),
+            "total_products_scraped": len(company_products) if company_products else 0
+        },
+        "tables": {
+            "company_basic_info": company_basic_info,
+            "company_fields": company_fields,
+            "company_hq": company_hq,
+            "company_products": company_products_table,
+            "company_branches": company_branches
+        }
+    }
+    
+    print(f"  ✓ Generated {len(company_basic_info)} company profiles")
+    print(f"  ✓ Created {len(profiles['tables'])} related tables")
+    
+    return profiles
+
+def generate_trade_policy_report(policy_data, product_config):
+    """
+    Generate trade_policy_report.json with country vs country structure
+    Structure: from_country -> to_country -> policies
+    """
+    print("\n[Generating] Trade Policy Report...")
+    
+    if not policy_data:
+        return None
+    
+    # Extract target countries from product config
+    all_countries = set()
+    for brand_name, config in product_config.items():
+        all_countries.update(config.get("target_countries", []))
+    
+    # Create country-to-country mapping
+    trade_policies = []
+    
+    # For each notification, map from_country to to_country
+    for notif in policy_data.get("notifications", []):
+        countries = notif.get("countries", [])
+        keyword = notif.get("keyword", "")
+        
+        for target_country in all_countries:
+            # Check if this notification applies to target country
+            if target_country in countries or not countries:
+                trade_policies.append({
+                    "from_country": "Exporting Country",  # User's origin
+                    "to_country": target_country,
+                    "policy_type": "Non-Tariff Barrier",
+                    "regulation_title": notif.get("title"),
+                    "regulation_code": notif.get("document_symbol"),
+                    "product_keyword": keyword,
+                    "issue_date": notif.get("issue_date"),
+                    "description": notif.get("title"),
+                    "countries_affected": countries,
+                    "source_url": f"https://epingalert.org/en/Search/Index?viewData={notif.get('document_symbol', '')}"
+                })
+    
+    # Group by country pairs
+    country_pairs = {}
+    for policy in trade_policies:
+        pair_key = f"{policy['from_country']}→{policy['to_country']}"
+        if pair_key not in country_pairs:
+            country_pairs[pair_key] = {
+                "from_country": policy['from_country'],
+                "to_country": policy['to_country'],
+                "policies": []
+            }
+        country_pairs[pair_key]["policies"].append({
+            "policy_type": policy["policy_type"],
+            "regulation_title": policy["regulation_title"],
+            "regulation_code": policy["regulation_code"],
+            "product_keyword": policy["product_keyword"],
+            "issue_date": policy["issue_date"],
+            "source_url": policy["source_url"]
+        })
+    
+    report = {
+        "metadata": {
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "total_policies": len(trade_policies),
+            "target_countries": list(all_countries),
+            "country_pairs": len(country_pairs)
+        },
+        "trade_routes": list(country_pairs.values()),
+        "summary_by_country": {}
+    }
+    
+    # Add summary by destination country
+    for country in all_countries:
+        policies_for_country = [p for p in trade_policies if p["to_country"] == country]
+        report["summary_by_country"][country] = {
+            "total_policies": len(policies_for_country),
+            "policy_types": list(set(p["policy_type"] for p in policies_for_country))
+        }
+    
+    print(f"  ✓ Generated {len(country_pairs)} trade routes")
+    print(f"  ✓ Total policies: {len(trade_policies)}")
+    
+    return report
+
+def generate_product_tariff_report(policy_data, products, product_config):
+    """
+    Generate product_tariff_report.json with item-level tariffs
+    Structure: product -> target_country -> tariff details
+    """
+    print("\n[Generating] Product Tariff Report...")
+    
+    if not policy_data:
+        return None
+    
+    tariffs = policy_data.get("tariffs", [])
+    hs_codes = policy_data.get("hs_codes", {})
+    
+    # Group products by category
+    product_categories = {}
+    for product in products:
+        brand = product.get("brand", "Unknown")
+        if brand not in product_categories:
+            product_categories[brand] = []
+        product_categories[brand].append(product)
+    
+    # Create product-level tariff entries
+    product_tariffs = []
+    
+    for tariff in tariffs:
+        hs_code = tariff.get("hs_code")
+        country = tariff.get("country")
+        
+        # Find matching category for this HS code
+        category_name = None
+        for cat, code in hs_codes.items():
+            if code == hs_code:
+                category_name = cat
+                break
+        
+        # Find products in this category
+        matching_products = []
+        for brand, prods in product_categories.items():
+            for prod in prods:
+                # Match by brand or category
+                if category_name and category_name.lower() in prod.get("product_name", "").lower():
+                    matching_products.append(prod)
+        
+        # Create tariff entry for each matching product
+        for product in matching_products:
+            product_tariffs.append({
+                "product_name": product.get("product_name"),
+                "brand": product.get("brand"),
+                "product_category": category_name,
+                "hs_code": hs_code,
+                "target_country": country,
+                "tariff_rate": tariff.get("rate"),
+                "tariff_description": tariff.get("description"),
+                "product_description": product.get("description"),
+                "ingredients": product.get("ingredients"),
+                "origin_country": "Exporting Country",
+                "estimated_duty": "To be calculated",
+                "additional_taxes": [],
+                "total_cost_impact": "To be calculated"
+            })
+    
+    # If no specific matches, create generic entries by HS code
+    if not product_tariffs:
+        for tariff in tariffs:
+            hs_code = tariff.get("hs_code")
+            country = tariff.get("country")
+            category_name = None
+            for cat, code in hs_codes.items():
+                if code == hs_code:
+                    category_name = cat
+                    break
+            
+            product_tariffs.append({
+                "product_name": f"{category_name} (Generic)",
+                "brand": "All Brands",
+                "product_category": category_name,
+                "hs_code": hs_code,
+                "target_country": country,
+                "tariff_rate": tariff.get("rate"),
+                "tariff_description": tariff.get("description"),
+                "origin_country": "Exporting Country",
+                "estimated_duty": "To be calculated",
+                "additional_taxes": [],
+                "total_cost_impact": "To be calculated"
+            })
+    
+    # Group by product and country
+    product_country_tariffs = {}
+    for tariff_entry in product_tariffs:
+        key = f"{tariff_entry['product_name']}_{tariff_entry['target_country']}"
+        if key not in product_country_tariffs:
+            product_country_tariffs[key] = tariff_entry
+    
+    report = {
+        "metadata": {
+            "generated_at": datetime.now(timezone.utc).isoformat(),
+            "total_products": len(products),
+            "total_tariff_entries": len(product_country_tariffs),
+            "hs_codes_covered": list(hs_codes.values())
+        },
+        "product_tariffs": list(product_country_tariffs.values()),
+        "summary_by_country": {},
+        "summary_by_hs_code": {}
+    }
+    
+    # Add summaries
+    for tariff in product_tariffs:
+        country = tariff["target_country"]
+        if country not in report["summary_by_country"]:
+            report["summary_by_country"][country] = {
+                "total_products": 0,
+                "average_tariff": "To be calculated",
+                "products": []
+            }
+        report["summary_by_country"][country]["total_products"] += 1
+        report["summary_by_country"][country]["products"].append(tariff["product_name"])
+    
+    for hs_code, category in hs_codes.items():
+        code = hs_codes[hs_code]
+        matching_tariffs = [t for t in product_tariffs if t["hs_code"] == code]
+        report["summary_by_hs_code"][code] = {
+            "category": hs_code,
+            "total_countries": len(set(t["target_country"] for t in matching_tariffs)),
+            "applicable_products": len(set(t["product_name"] for t in matching_tariffs))
+        }
+    
+    print(f"  ✓ Generated {len(product_country_tariffs)} product-tariff entries")
+    print(f"  ✓ Covering {len(report['summary_by_country'])} countries")
+    
+    return report
+
 # ========== Main Workflow ==========
 def main():
     global USE_LLM_INGREDIENTS
@@ -1432,7 +1938,6 @@ def main():
     parser = argparse.ArgumentParser(description="Babi Product Intelligence Scraper")
     parser.add_argument("--brand-file", required=True, help="Path to Brand.md file")
     parser.add_argument("--outdir", default="output", help="Output directory")
-    parser.add_argument("--provider", choices=["openai", "azure"], default="openai", help="LLM provider")
     parser.add_argument("--use-llm-ingredients", action="store_true", 
                        help="Use LLM to extract ingredients when HTML parsing fails (costs $)")
     parser.add_argument("--debug", action="store_true",
@@ -1447,6 +1952,7 @@ def main():
     
     if USE_LLM_INGREDIENTS:
         print("🤖 LLM ingredient extraction: ENABLED")
+    
     # Step 0: Extract product configuration from Brand.md using LLM
     product_config = None
     config_file = os.path.join(args.outdir, "product_config.json")
@@ -1456,7 +1962,7 @@ def main():
         with open(config_file, "r", encoding="utf-8") as f:
             product_config = json.load(f)
     else:
-        product_config = extract_product_config_from_brand_md(args.brand_file, provider=args.provider)
+        product_config = extract_product_config_from_brand_md(args.brand_file, provider="openai")
         if product_config:
             # Save config for reuse
             with open(config_file, "w", encoding="utf-8") as f:
@@ -1478,15 +1984,31 @@ def main():
     if isinstance(scraping_result, dict):
         products = scraping_result["products"]
         nutrition_data = scraping_result["nutrition_data"]
+        raw_content = scraping_result.get("raw_content", [])
     else:
         products = scraping_result
         nutrition_data = {}
+        raw_content = []
     
     # Save products
     products_file = os.path.join(args.outdir, "products.json")
     with open(products_file, "w", encoding="utf-8") as f:
         json.dump(products, f, ensure_ascii=False, indent=2)
     print(f"\n✓ Saved {len(products)} products → {products_file}")
+    
+    # Save intermediate AI extraction data (structured LLM output)
+    ai_extraction_file = os.path.join(args.outdir, "ai_extracted_structured_data.json")
+    ai_extraction_data = {
+        "extraction_timestamp": datetime.now(timezone.utc).isoformat(),
+        "extraction_source": "LLM-based product extraction from website crawl",
+        "total_products_extracted": len(products),
+        "total_nutrition_records": len(nutrition_data) if nutrition_data else 0,
+        "products": products,
+        "nutrition_data": nutrition_data if nutrition_data else {}
+    }
+    with open(ai_extraction_file, "w", encoding="utf-8") as f:
+        json.dump(ai_extraction_data, f, ensure_ascii=False, indent=2)
+    print(f"✓ Saved AI extraction data → {ai_extraction_file}")
     
     # Save nutrition data separately
     if nutrition_data:
@@ -1495,6 +2017,17 @@ def main():
             json.dump(nutrition_data, f, ensure_ascii=False, indent=2)
         print(f"✓ Saved nutrition data → {nutrition_file}")
     
+    # Save raw crawled content
+    if raw_content:
+        raw_content_file = os.path.join(args.outdir, "crawled_site_content_raw.json")
+        with open(raw_content_file, "w", encoding="utf-8") as f:
+            json.dump(raw_content, f, ensure_ascii=False, indent=2)
+        print(f"✓ Saved {len(raw_content)} raw pages → {raw_content_file}")
+        
+        # Calculate and show total size
+        total_size = sum(item["content_length"] for item in raw_content)
+        print(f"  📊 Total raw content: {total_size:,} characters ({total_size/1024/1024:.2f} MB)")
+    
     # Export to CSV
     if products:
         df = pd.DataFrame(products)
@@ -1502,8 +2035,73 @@ def main():
         df.to_csv(csv_path, index=False, encoding="utf-8-sig")
         print(f"✓ Exported to CSV → {csv_path}")
     
+    # Phase 1B: Scrape company list
+    company_products = []
+    company_raw_content = []
+    
+    # Load company list
+    company_list_data = load_company_list(args.outdir)
+    
+    if company_list_data:
+        # Scrape company websites
+        scrape_result = scrape_company_list(
+            company_list_data,
+            debug=args.debug,
+            max_per_site=20
+        )
+        
+        company_products = scrape_result["company_products"]
+        company_raw_content = scrape_result.get("raw_content", [])
+        
+        # Save company products
+        if company_products:
+            company_file = os.path.join(args.outdir, "company_products.json")
+            with open(company_file, "w", encoding="utf-8") as f:
+                json.dump(company_products, f, ensure_ascii=False, indent=2)
+            print(f"\n✓ Saved {len(company_products)} company products → {company_file}")
+            
+            # Save intermediate AI extraction data for company products
+            company_ai_extraction_file = os.path.join(args.outdir, "company_ai_extracted_structured_data.json")
+            company_ai_extraction_data = {
+                "extraction_timestamp": datetime.now(timezone.utc).isoformat(),
+                "extraction_source": "LLM-based product extraction from company websites",
+                "total_companies_scraped": len(set([p.get("company_name") for p in company_products if p.get("company_name")])),
+                "total_products_extracted": len(company_products),
+                "company_products": company_products
+            }
+            with open(company_ai_extraction_file, "w", encoding="utf-8") as f:
+                json.dump(company_ai_extraction_data, f, ensure_ascii=False, indent=2)
+            print(f"✓ Saved company AI extraction data → {company_ai_extraction_file}")
+            
+            # Export to CSV
+            df_company = pd.DataFrame(company_products)
+            company_csv = os.path.join(args.outdir, "company_products.csv")
+            df_company.to_csv(company_csv, index=False, encoding="utf-8-sig")
+            print(f"✓ Exported company products → {company_csv}")
+            
+            # Show statistics by company type
+            if "company_type" in df_company.columns:
+                type_counts = df_company["company_type"].value_counts()
+                print(f"\n  Products by Company Type:")
+                for ctype, count in type_counts.items():
+                    print(f"    - {ctype}: {count} products")
+        
+        # Save company scraping raw content
+        if company_raw_content:
+            company_raw_file = os.path.join(args.outdir, "company_products_raw_content.json")
+            with open(company_raw_file, "w", encoding="utf-8") as f:
+                json.dump(company_raw_content, f, ensure_ascii=False, indent=2)
+            print(f"✓ Saved {len(company_raw_content)} raw pages → {company_raw_file}")
+            
+            # Calculate and show total size
+            total_size = sum(item["content_length"] for item in company_raw_content)
+            print(f"  📊 Total raw content: {total_size:,} characters ({total_size/1024/1024:.2f} MB)")
+    else:
+        print("\n⚠️  No initial_company_list.json found in output directory.")
+        print("   Run Phase 3 first to generate company list.")
+    
     # Phase 2: Scrape policy data
-    policy_data = scrape_policy_data(products, product_config, provider=args.provider, debug=args.debug)
+    policy_data = scrape_policy_data(products, product_config, provider="openai", debug=args.debug)
     
     # Save policy data
     policy_file = os.path.join(args.outdir, "policy_data.json")
@@ -1525,6 +2123,77 @@ def main():
         df_tariff.to_csv(tariff_csv, index=False, encoding="utf-8-sig")
         print(f"✓ Exported tariffs → {tariff_csv}")
     
+    # Phase 3: Industry Company Search
+    print("\n" + "="*60)
+    print("PHASE 3: INDUSTRY COMPANY SEARCH")
+    print("="*60)
+    
+    company_list_file = os.path.join(args.outdir, "initial_company_list.json")
+    
+    # Check if company list already exists
+    if os.path.exists(company_list_file):
+        print(f"\n[Company Search] Loading cached company list from {company_list_file}")
+        with open(company_list_file, "r", encoding="utf-8") as f:
+            company_list = json.load(f)
+    else:
+        # Generate new company list using LLM
+        company_list = search_industry_companies(args.brand_file, provider="openai")
+        
+        if company_list:
+            # Save company list
+            with open(company_list_file, "w", encoding="utf-8") as f:
+                json.dump(company_list, f, ensure_ascii=False, indent=2)
+            print(f"\n✓ Saved initial company list → {company_list_file}")
+            
+            # Export companies to CSV
+            if company_list.get("companies"):
+                companies_df = pd.DataFrame(company_list["companies"])
+                companies_csv = os.path.join(args.outdir, "initial_company_list.csv")
+                companies_df.to_csv(companies_csv, index=False, encoding="utf-8-sig")
+                print(f"✓ Exported company list → {companies_csv}")
+                
+                # Show statistics
+                company_types = companies_df["company_type"].value_counts()
+                print(f"\n  Company Types:")
+                for ctype, count in company_types.items():
+                    print(f"    - {ctype}: {count}")
+        else:
+            print("  ⚠️  Failed to generate company list")
+    
+    # ========== FINAL OUTPUT GENERATION ==========
+    print("\n" + "="*60)
+    print("GENERATING FINAL OUTPUT FILES")
+    print("="*60)
+    
+    # 1. Generate company_profiles.json
+    company_profiles = generate_company_profiles(company_list, company_products, products)
+    if company_profiles:
+        profiles_file = os.path.join(args.outdir, "company_profiles.json")
+        with open(profiles_file, "w", encoding="utf-8") as f:
+            json.dump(company_profiles, f, ensure_ascii=False, indent=2)
+        print(f"\n✓ Saved company profiles → {profiles_file}")
+        print(f"  📊 Tables: {', '.join(company_profiles['tables'].keys())}")
+    
+    # 2. Generate trade_policy_report.json
+    trade_policy_report = generate_trade_policy_report(policy_data, product_config)
+    if trade_policy_report:
+        trade_file = os.path.join(args.outdir, "trade_policy_report.json")
+        with open(trade_file, "w", encoding="utf-8") as f:
+            json.dump(trade_policy_report, f, ensure_ascii=False, indent=2)
+        print(f"\n✓ Saved trade policy report → {trade_file}")
+        print(f"  📊 Trade routes: {trade_policy_report['metadata']['country_pairs']}")
+        print(f"  📊 Total policies: {trade_policy_report['metadata']['total_policies']}")
+    
+    # 3. Generate product_tariff_report.json
+    product_tariff_report = generate_product_tariff_report(policy_data, products, product_config)
+    if product_tariff_report:
+        tariff_file = os.path.join(args.outdir, "product_tariff_report.json")
+        with open(tariff_file, "w", encoding="utf-8") as f:
+            json.dump(product_tariff_report, f, ensure_ascii=False, indent=2)
+        print(f"\n✓ Saved product tariff report → {tariff_file}")
+        print(f"  📊 Tariff entries: {product_tariff_report['metadata']['total_tariff_entries']}")
+        print(f"  📊 Countries covered: {len(product_tariff_report['summary_by_country'])}")
+    
     # Summary
     print("\n" + "="*60)
     print("SUMMARY")
@@ -1537,25 +2206,32 @@ def main():
     llm_extracted = sum(1 for p in products if p.get("extraction_method") == "llm")
     html_extracted = products_with_ingredients - llm_extracted
     
-    print(f"\nIngredient Extraction:")
-    print(f"  ✓ Total with ingredients: {products_with_ingredients}/{len(products)} ({products_with_ingredients/len(products)*100:.0f}%)")
-    if html_extracted > 0:
-        print(f"  ✓ HTML extraction: {html_extracted}")
-    if llm_extracted > 0:
-        print(f"  🤖 LLM extraction: {llm_extracted}")
-    if products_with_ingredients < len(products):
-        print(f"  ⚠️  Missing ingredients: {len(products) - products_with_ingredients}")
-    
-    print(f"\nPolicy notifications: {len(policy_data['notifications'])}")
-    print(f"Tariff records: {len(policy_data['tariffs'])}")
-    print(f"Tracked ingredients: {', '.join(policy_data['keywords'])}")
-    print(f"Target markets: {', '.join(policy_data['target_countries'])}")
-    
     # HS codes summary
     if policy_data.get('hs_codes'):
         print(f"\nHS Codes Determined:")
         for category, code in policy_data['hs_codes'].items():
             print(f"  • {category}: {code}")
+    
+    # Company list summary
+    if company_list:
+        print(f"\nIndustry Company Search:")
+        print(f"  ✓ Companies identified: {len(company_list.get('companies', []))}")
+        print(f"  ✓ Industry: {company_list.get('industry', 'N/A')}")
+        if company_list.get('search_criteria'):
+            criteria = company_list['search_criteria']
+            if criteria.get('target_regions'):
+                print(f"  ✓ Target regions: {', '.join(criteria.get('target_regions', [])[:5])}")
+    
+    # Company scraping summary
+    if company_products:
+        print(f"\nIndustry Company Products Scraped:")
+        print(f"  ✓ Total products: {len(company_products)}")
+        if company_products and "company_type" in company_products[0]:
+            type_counts = {}
+            for p in company_products:
+                ctype = p.get("company_type", "Unknown")
+                type_counts[ctype] = type_counts.get(ctype, 0) + 1
+            print(f"  ✓ By type: {', '.join([f'{k}={v}' for k,v in list(type_counts.items())[:3]])}")
     
     print(f"\nAll files saved to: {args.outdir}/")
     print("\n✅ Scraping complete!")

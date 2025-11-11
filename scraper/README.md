@@ -3,7 +3,7 @@
 Automated scraper to extract ingredient data from Babi's product websites and related policy/tariff information.
 
 ## What It Does
-
+## Pipeline one (user product tariff scraping)
 ### Phase 1: Product Scraping
 Scrapes your actual product websites:
 - **KOH Coconut** (Taiwan + International sites)
@@ -24,6 +24,49 @@ Based on ingredients found, searches:
 
 **For target markets:**
 United States, Canada, Ireland, UK, Germany, France, China, Hong Kong, Cambodia, Guam
+
+
+## Pipeline 2 (Market Intelligence)
+### Phase 1: Industry Company Search (LLM-powered)
+AI-powered company discovery using Brand.md:
+- **🤖 LLM analyzes Brand.md** to identify companies in the same industry/field
+- **🏭 Discovers manufacturers, brands, distributors, retailers, and wholesalers** operating in your market
+- **🌍 Targets similar regions** (e.g., US, Canada, Europe, Asia) based on your expansion plans
+- **📋 Generates unified company list** without pre-categorizing as buyer/competitor
+- **🔗 Provides website URLs** and product page URLs for each company
+- **📊 Scores relevance (1-10)** based on similarity to your market space
+
+**Output**: `initial_company_list.json` - Comprehensive list of 20-30 industry companies with:
+```json
+{
+  "industry": "functional beverage industry",
+  "search_criteria": {
+    "product_categories": ["coconut water", "aloe vera drinks", ...],
+    "target_regions": ["United States", "Canada", "Thailand", ...],
+    "company_types": ["manufacturer", "brand", "distributor", "retailer"]
+  },
+  "companies": [
+    {
+      "name": "Company Name",
+      "company_type": "brand|distributor|manufacturer|retailer|wholesaler",
+      "website": "https://www.example.com",
+      "products_url": "https://www.example.com/products",
+      "relevance_score": 9
+    }
+  ]
+}
+```
+
+### Phase 2: Company Website Scraping (Automated)
+Automatic scraping of discovered companies:
+- **🕷️ Scrapes product pages** from all companies in `initial_company_list.json`
+- **📦 Extracts product details** (names, prices, ingredients, descriptions)
+- **🏷️ Preserves company metadata** (type, region, relevance score)
+- **💾 Stores raw HTML content** for future analysis
+
+**Output**: `company_products.json` and `company_products.csv` with competitor intelligence
+
+**See [MARKET_RECOMMENDATIONS.md](MARKET_RECOMMENDATIONS.md) and [SCRAPING_WORKFLOW.md](SCRAPING_WORKFLOW.md) for details.**
 
 ## Quick Start
 
@@ -59,15 +102,26 @@ The scraper will:
 | `product_config.json` | **LLM-extracted config** from Brand.md |
 | `products.json` | All product data (raw) |
 | `products.csv` | Product data (Excel-friendly) |
+| `nutrition_data.json` | Nutrition facts and technical PDFs |
+| **`crawled_site_content_raw.json`** | **Raw HTML from all crawled pages (your brands)** |
 | `policy_data.json` | All policy/tariff data (raw) |
 | `policy_notifications.csv` | Food safety regulations |
 | `tariffs.csv` | Tariff rates by country |
+| **`market_recommendations.json`** | **AI-recommended buyers & competitors** |
+| **`potential_buyers.csv`** | **Retailers/distributors to target** |
+| **`competitors.csv`** | **Competitor brands to monitor** |
+| **`competitor_products.json/.csv`** | **Scraped competitor products** |
+| **`buyer_products.json/.csv`** | **Buyer product portfolios** |
+| **`market_intel_raw_content.json`** | **Raw HTML from competitor/buyer sites** |
 
 ## Command Options
 
 ```powershell
-# Basic run (required)
+# Basic run (generates recommendations but doesn't scrape them)
 python main.py --brand-file Brand.md
+
+# Scrape market intelligence (competitors + buyers) - NEW!
+python main.py --brand-file Brand.md --scrape-market-intel
 
 # Custom output directory
 python main.py --brand-file Brand.md --outdir my_folder
@@ -77,6 +131,19 @@ python main.py --brand-file Brand.md --provider azure
 
 # Enable LLM ingredient extraction (recommended for better results)
 python main.py --brand-file Brand.md --use-llm-ingredients
+
+# Full power mode (everything enabled)
+python main.py --brand-file Brand.md --scrape-market-intel --use-llm-ingredients --debug
+```
+
+### 🆕 Market Intelligence Commands
+
+```powershell
+# Step 1: Generate buyer/competitor recommendations only
+python market_recommendations.py --brand-file Brand.md
+
+# Step 2: Scrape the recommendations
+python main.py --brand-file Brand.md --scrape-market-intel
 ```
 
 ### 🤖 LLM Ingredient Extraction

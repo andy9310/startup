@@ -1,0 +1,642 @@
+{
+  "extraction_timestamp": "2025-11-11T02:55:07.066467+00:00",
+  "extraction_source": "LLM-based product extraction from website crawl",
+  "total_products_extracted": 22,
+  "total_nutrition_records": 3,
+  "products": [
+    {
+      "url": "https://www.kohcoconut.com/product-page/non-dairy-coconut-milk-1l-33-8oz-tetra-pak",
+      "scraped_at": "2025-11-11T02:54:22.845696+00:00",
+      "product_name": "Non-Dairy Coconut Milk 1L (33.8oz) Tetra Pak",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 1000,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/酷椰嶼椰子西瓜汁-1l",
+      "scraped_at": "2025-11-11T02:54:24.136911+00:00",
+      "product_name": "Coconut Water & Watermelon 1L (33.8oz) Tetra Pak",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 1000,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/coconut-water-mango-1l-33-8oz-tetra-pak",
+      "scraped_at": "2025-11-11T02:54:25.638774+00:00",
+      "product_name": "Coconut Water & Mango 1L (33.8oz) Tetra Pak",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 1000,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/koh-coconut-100-100-coconut-water-500ml-16-9oz-pet",
+      "scraped_at": "2025-11-11T02:54:26.973067+00:00",
+      "product_name": "KOH Coconut 100% Coconut Water 500mL (16.9oz) PET",
+      "ingredients": "KOH COCONUT 100% Coconut water is made from freshly cut Thai coconuts; minimally processed without sugar, preservatives or additives to ensure the freshest product possible.",
+      "description": null,
+      "volume_ml": 500,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/100-coconut-water-250ml-8-45oz-tetra-pak",
+      "scraped_at": "2025-11-11T02:54:28.233307+00:00",
+      "product_name": "100% Coconut Water 250mL (8.45oz) Tetra Pak",
+      "ingredients": "KOH COCONUT 100% Coconut water is made from freshly cut Thai coconuts; minimally processed without sugar, preservatives or additives to ensure the freshest product possible.",
+      "description": null,
+      "volume_ml": 250,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/100-coconut-water-1l-33-8oz-tetra-pak",
+      "scraped_at": "2025-11-11T02:54:29.975064+00:00",
+      "product_name": "100% Coconut Water 1L (33.8oz) Tetra Pak",
+      "ingredients": "KOH COCONUT 100% Coconut water is made from freshly cut Thai coconuts; minimally processed without sugar, preservatives or additives to ensure the freshest product possible.",
+      "description": null,
+      "volume_ml": 1000,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/酷椰嶼100-椰子汁-500ml",
+      "scraped_at": "2025-11-11T02:54:31.469705+00:00",
+      "product_name": "酷椰嶼100%椰子汁 500ml",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 500,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/酷椰嶼100-椰子汁-250ml",
+      "scraped_at": "2025-11-11T02:54:33.134463+00:00",
+      "product_name": "酷椰嶼100%椰子汁 250ml",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 250,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/酷椰嶼椰子芒果汁-1l",
+      "scraped_at": "2025-11-11T02:54:34.400158+00:00",
+      "product_name": "酷椰嶼椰子芒果汁 1L",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 1000,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/酷椰嶼椰奶",
+      "scraped_at": "2025-11-11T02:54:35.933073+00:00",
+      "product_name": "酷椰嶼椰奶 1L",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 1000,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.kohcoconut.com/product-page/酷椰嶼100-椰子汁",
+      "scraped_at": "2025-11-11T02:54:37.540289+00:00",
+      "product_name": "酷椰嶼100%椰子汁1L",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": 1000,
+      "brand": "KOH Coconut",
+      "target_countries": [
+        "Ireland",
+        "Guam",
+        "China",
+        "Hong Kong",
+        "United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Original",
+      "ingredients": null,
+      "description": "Straight from the plant. For savoring the 'real thing' with just a bit of sweetening and nothing else.",
+      "volume_ml": 500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Kiwi Strawberry",
+      "ingredients": null,
+      "description": "Made with fresh cut whole aloe vera pieces. An Authentic blend of the sweet flavor of strawberries with the tart Kiwi taste in it.",
+      "volume_ml": 500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Honeydew",
+      "ingredients": null,
+      "description": "A luscious combination with such a well-balanced fruit. And a touch of apple juice.",
+      "volume_ml": 500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Coconut",
+      "ingredients": null,
+      "description": "We couldn’t miss a blend with the most popular fruit from Thailand. Very delicate aftertaste.",
+      "volume_ml": 500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Pink Lemonade",
+      "ingredients": null,
+      "description": "For the ones who like a bit of a citrus kick. With a dash of grape skin extract.",
+      "volume_ml": 500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Peach",
+      "ingredients": null,
+      "description": "Intense and a bit tangy. A winning combination with Aloe juice and pulp.",
+      "volume_ml": 1500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Mango",
+      "ingredients": null,
+      "description": "A classic tropical fruit, from the lush groves of Thailand.",
+      "volume_ml": 1500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Watermelon",
+      "ingredients": null,
+      "description": "Delightfully refreshing. Perfect for hot summer days. One of the best sellers.",
+      "volume_ml": 1500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - Blueberry",
+      "ingredients": null,
+      "description": "The latest addition to our family! A luscious and mouth watering blend.",
+      "volume_ml": 1500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.vivaloeworldwide.com/products",
+      "scraped_at": "2025-11-11T02:54:56.425444+00:00",
+      "product_name": "VIVALOE - White Grape Aloe",
+      "ingredients": null,
+      "description": "Still a great taste, Still very refreshing. Now Low Cal: zero sugar added and only 35 Cal per serving.",
+      "volume_ml": 500,
+      "brand": "VIVALOE",
+      "target_countries": [
+        "Canada",
+        "Cambodia",
+        "United States",
+        "Central Canada",
+        "Western United States"
+      ]
+    },
+    {
+      "url": "https://www.noyuteasworldwide.com/noyucraft",
+      "scraped_at": "2025-11-11T02:55:03.866371+00:00",
+      "product_name": "About",
+      "ingredients": null,
+      "description": null,
+      "volume_ml": null,
+      "brand": "NOYU Teas",
+      "target_countries": [
+        "Taiwan",
+        "United States"
+      ]
+    }
+  ],
+  "nutrition_data": {
+    "KOH Coconut_https://www.kohcoconut.com/home-usa": {
+      "https://www.kohcoconut.com/faq": {
+        "source_url": "https://www.kohcoconut.com/faq",
+        "found_keywords": [
+          "fat"
+        ],
+        "pdf_links": [],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.kohcoconut.com/product-page/non-dairy-coconut-milk-1l-33-8oz-tetra-pak": {
+        "source_url": "https://www.kohcoconut.com/product-page/non-dairy-coconut-milk-1l-33-8oz-tetra-pak",
+        "found_keywords": [
+          "vitamin"
+        ],
+        "pdf_links": [],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.kohcoconut.com/product-page/酷椰嶼椰子西瓜汁-1l": {
+        "source_url": "https://www.kohcoconut.com/product-page/酷椰嶼椰子西瓜汁-1l",
+        "found_keywords": [
+          "ingredient",
+          "ingredients"
+        ],
+        "pdf_links": [],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.kohcoconut.com/product-page/koh-coconut-100-100-coconut-water-500ml-16-9oz-pet": {
+        "source_url": "https://www.kohcoconut.com/product-page/koh-coconut-100-100-coconut-water-500ml-16-9oz-pet",
+        "found_keywords": [
+          "ingredient",
+          "calories",
+          "fat"
+        ],
+        "pdf_links": [],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.kohcoconut.com/product-page/100-coconut-water-250ml-8-45oz-tetra-pak": {
+        "source_url": "https://www.kohcoconut.com/product-page/100-coconut-water-250ml-8-45oz-tetra-pak",
+        "found_keywords": [
+          "ingredient",
+          "calories",
+          "fat"
+        ],
+        "pdf_links": [],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.kohcoconut.com/product-page/100-coconut-water-1l-33-8oz-tetra-pak": {
+        "source_url": "https://www.kohcoconut.com/product-page/100-coconut-water-1l-33-8oz-tetra-pak",
+        "found_keywords": [
+          "ingredient",
+          "calories",
+          "fat"
+        ],
+        "pdf_links": [],
+        "nutritional_info": null,
+        "ingredients_info": null
+      }
+    },
+    "VIVALOE_https://www.vivaloeworldwide.com": {
+      "https://www.vivaloeworldwide.com": {
+        "source_url": "https://www.vivaloeworldwide.com",
+        "found_keywords": [
+          "tech info"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Newsletter/FAQ/Tech Info.",
+            "type": "link"
+          },
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Tech Info",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.vivaloeworldwide.com/what-s-all-about": {
+        "source_url": "https://www.vivaloeworldwide.com/what-s-all-about",
+        "found_keywords": [
+          "ingredient",
+          "ingredients",
+          "tech info"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Newsletter/FAQ/Tech Info.",
+            "type": "link"
+          },
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Tech Info",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.vivaloeworldwide.com/products": {
+        "source_url": "https://www.vivaloeworldwide.com/products",
+        "found_keywords": [
+          "tech info"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Newsletter/FAQ/Tech Info.",
+            "type": "link"
+          },
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Tech Info",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.vivaloeworldwide.com/faq-tech-info": {
+        "source_url": "https://www.vivaloeworldwide.com/faq-tech-info",
+        "found_keywords": [
+          "nutrition",
+          "nutritional",
+          "tech info",
+          "technical"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Newsletter/FAQ/Tech Info.",
+            "type": "link"
+          },
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Tech Info",
+            "type": "link"
+          },
+          {
+            "url": "https://www.vivaloeworldwide.com/_files/ugd/e0680d_43f91edc42b04be08de153d5cb1b6e42.pdf",
+            "text": "Technical & Loading Info",
+            "type": "pdf"
+          },
+          {
+            "url": "https://www.vivaloeworldwide.com/_files/ugd/e0680d_0c103dcd2649489f8460e6a20e3be92f.pdf",
+            "text": "Ingrediens & Nutritional Info",
+            "type": "pdf"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.vivaloeworldwide.com/where-we-are": {
+        "source_url": "https://www.vivaloeworldwide.com/where-we-are",
+        "found_keywords": [
+          "tech info"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Newsletter/FAQ/Tech Info.",
+            "type": "link"
+          },
+          {
+            "url": "https://www.vivaloeworldwide.com/faq-tech-info",
+            "text": "Tech Info",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      }
+    },
+    "NOYU Teas_https://www.noyuteasworldwide.com": {
+      "https://www.noyuteasworldwide.com": {
+        "source_url": "https://www.noyuteasworldwide.com",
+        "found_keywords": [
+          "technical"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.noyuteasworldwide.com/technical-info",
+            "text": "TECHNICAL INFO",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.noyuteasworldwide.com/tea-of-joy": {
+        "source_url": "https://www.noyuteasworldwide.com/tea-of-joy",
+        "found_keywords": [
+          "technical"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.noyuteasworldwide.com/technical-info",
+            "text": "TECHNICAL INFO",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.noyuteasworldwide.com/noyufunctional": {
+        "source_url": "https://www.noyuteasworldwide.com/noyufunctional",
+        "found_keywords": [
+          "calories",
+          "vitamin",
+          "technical"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.noyuteasworldwide.com/technical-info",
+            "text": "TECHNICAL INFO",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.noyuteasworldwide.com/noyucraft": {
+        "source_url": "https://www.noyuteasworldwide.com/noyucraft",
+        "found_keywords": [
+          "technical"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.noyuteasworldwide.com/technical-info",
+            "text": "TECHNICAL INFO",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.noyuteasworldwide.com/noyupure": {
+        "source_url": "https://www.noyuteasworldwide.com/noyupure",
+        "found_keywords": [
+          "technical"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.noyuteasworldwide.com/technical-info",
+            "text": "TECHNICAL INFO",
+            "type": "link"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      },
+      "https://www.noyuteasworldwide.com/technical-info": {
+        "source_url": "https://www.noyuteasworldwide.com/technical-info",
+        "found_keywords": [
+          "nutrition",
+          "ingredient",
+          "ingredients",
+          "technical",
+          "facts"
+        ],
+        "pdf_links": [
+          {
+            "url": "https://www.noyuteasworldwide.com/technical-info",
+            "text": "TECHNICAL INFO",
+            "type": "link"
+          },
+          {
+            "url": "https://www.noyuteasworldwide.com/_files/ugd/e0680d_70588e65c7fc4fc19827597ae40e07e8.pdf",
+            "text": "NUTRITION FACTS & INGREDIENTS",
+            "type": "pdf"
+          }
+        ],
+        "nutritional_info": null,
+        "ingredients_info": null
+      }
+    }
+  }
+}

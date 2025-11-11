@@ -1,0 +1,367 @@
+{
+  "metadata": {
+    "generated_at": "2025-11-11T02:57:10.350294+00:00",
+    "total_products": 22,
+    "total_tariff_entries": 20,
+    "hs_codes_covered": [
+      "2009.11",
+      "2009.90"
+    ]
+  },
+  "product_tariffs": [
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Western United States",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Cambodia",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Canada",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Hong Kong",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "China",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Guam",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Ireland",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Taiwan",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "Central Canada",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Coconut Milk and Coconut Water (Generic)",
+      "brand": "All Brands",
+      "product_category": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.11",
+      "target_country": "United States",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Western United States",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Cambodia",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Canada",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Hong Kong",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "China",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Guam",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Ireland",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Taiwan",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "Central Canada",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    },
+    {
+      "product_name": "Aloe Vera Beverages (Generic)",
+      "brand": "All Brands",
+      "product_category": "Aloe Vera Beverages",
+      "hs_code": "2009.90",
+      "target_country": "United States",
+      "tariff_rate": null,
+      "tariff_description": null,
+      "origin_country": "Exporting Country",
+      "estimated_duty": "To be calculated",
+      "additional_taxes": [],
+      "total_cost_impact": "To be calculated"
+    }
+  ],
+  "summary_by_country": {
+    "Western United States": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "Cambodia": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "Canada": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "Hong Kong": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "China": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "Guam": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "Ireland": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "Taiwan": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "Central Canada": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    },
+    "United States": {
+      "total_products": 2,
+      "average_tariff": "To be calculated",
+      "products": [
+        "Coconut Milk and Coconut Water (Generic)",
+        "Aloe Vera Beverages (Generic)"
+      ]
+    }
+  },
+  "summary_by_hs_code": {
+    "2009.11": {
+      "category": "Coconut Milk and Coconut Water",
+      "total_countries": 10,
+      "applicable_products": 1
+    },
+    "2009.90": {
+      "category": "Aloe Vera Beverages",
+      "total_countries": 10,
+      "applicable_products": 1
+    }
+  }
+}

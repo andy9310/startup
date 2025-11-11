@@ -1,0 +1,1153 @@
+{
+  "metadata": {
+    "generated_at": "2025-11-11T02:57:10.347784+00:00",
+    "industry": "beverage industry",
+    "total_companies": 21,
+    "total_products_scraped": 0
+  },
+  "tables": {
+    "company_basic_info": [
+      {
+        "company_id": "COMP_001",
+        "name": "Zico Coconut Water",
+        "company_type": "brand",
+        "website": "https://www.zico.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 9,
+        "description": "Zico is a well-known brand of coconut water in the U.S. market, offering a variety of flavors and products."
+      },
+      {
+        "company_id": "COMP_002",
+        "name": "Alo Drink",
+        "company_type": "brand",
+        "website": "https://www.alodrink.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 9,
+        "description": "Alo Drink specializes in aloe vera beverages and is a popular choice among health-conscious consumers."
+      },
+      {
+        "company_id": "COMP_003",
+        "name": "Coco Libre",
+        "company_type": "brand",
+        "website": "https://www.cocolibre.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 8,
+        "description": "Coco Libre offers organic coconut water and is known for its commitment to quality and sustainability."
+      },
+      {
+        "company_id": "COMP_004",
+        "name": "Vita Coco",
+        "company_type": "brand",
+        "website": "https://www.vitacoco.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 10,
+        "description": "Vita Coco is one of the leading coconut water brands in the U.S., known for its wide distribution and variety of flavors."
+      },
+      {
+        "company_id": "COMP_005",
+        "name": "Aloe Gloe",
+        "company_type": "brand",
+        "website": "https://www.aloegloe.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 8,
+        "description": "Aloe Gloe offers organic aloe vera drinks and is focused on health and wellness."
+      },
+      {
+        "company_id": "COMP_006",
+        "name": "Coconut Collaborative",
+        "company_type": "brand",
+        "website": "https://www.coconutcollaborative.co.uk",
+        "region": "Europe",
+        "industry": "beverage industry",
+        "relevance_score": 7,
+        "description": "A UK-based brand that offers coconut-based products, including coconut water and desserts."
+      },
+      {
+        "company_id": "COMP_007",
+        "name": "Aloe Vera of America",
+        "company_type": "manufacturer",
+        "website": "https://www.aloeveraofamerica.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 7,
+        "description": "Aloe Vera of America produces a range of aloe vera products, including drinks and supplements."
+      },
+      {
+        "company_id": "COMP_008",
+        "name": "Tropical Oasis",
+        "company_type": "brand",
+        "website": "https://www.tropicaloasis.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 6,
+        "description": "Tropical Oasis offers a variety of health-focused beverages, including aloe vera and coconut water."
+      },
+      {
+        "company_id": "COMP_009",
+        "name": "Naked Juice",
+        "company_type": "brand",
+        "website": "https://www.nakedjuice.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 5,
+        "description": "Naked Juice offers a range of smoothies and functional beverages, appealing to health-conscious consumers."
+      },
+      {
+        "company_id": "COMP_010",
+        "name": "Coconut Water Company",
+        "company_type": "distributor",
+        "website": "https://www.coconutwatercompany.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 8,
+        "description": "A distributor specializing in coconut water products, providing a variety of brands to retailers."
+      },
+      {
+        "company_id": "COMP_011",
+        "name": "Aloe Vera Company",
+        "company_type": "distributor",
+        "website": "https://www.aloeveracompany.com",
+        "region": "Canada",
+        "industry": "beverage industry",
+        "relevance_score": 7,
+        "description": "A Canadian distributor focused on aloe vera products, serving various retail channels."
+      },
+      {
+        "company_id": "COMP_012",
+        "name": "Health-Ade Kombucha",
+        "company_type": "brand",
+        "website": "https://www.health-ade.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 5,
+        "description": "Health-Ade specializes in kombucha but also offers functional beverages that appeal to health-conscious consumers."
+      },
+      {
+        "company_id": "COMP_013",
+        "name": "Brew Dr. Kombucha",
+        "company_type": "brand",
+        "website": "https://www.brewdrkombucha.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 5,
+        "description": "Brew Dr. Kombucha offers a variety of kombucha flavors and is popular in the health beverage market."
+      },
+      {
+        "company_id": "COMP_014",
+        "name": "Coco & Co.",
+        "company_type": "brand",
+        "website": "https://www.cocoandco.com",
+        "region": "Europe",
+        "industry": "beverage industry",
+        "relevance_score": 6,
+        "description": "A European brand offering premium coconut water products, focusing on quality and taste."
+      },
+      {
+        "company_id": "COMP_015",
+        "name": "Aloe Vera Juice Co.",
+        "company_type": "manufacturer",
+        "website": "https://www.aloeverajuiceco.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 7,
+        "description": "A manufacturer of aloe vera juice and drinks, catering to health-focused consumers."
+      },
+      {
+        "company_id": "COMP_016",
+        "name": "Functional Beverage Company",
+        "company_type": "distributor",
+        "website": "https://www.functionalbeverageco.com",
+        "region": "Canada",
+        "industry": "beverage industry",
+        "relevance_score": 6,
+        "description": "A distributor specializing in functional beverages, including health drinks and wellness products."
+      },
+      {
+        "company_id": "COMP_017",
+        "name": "Pure Coconut Water",
+        "company_type": "brand",
+        "website": "https://www.purecoconutwater.com",
+        "region": "United States",
+        "industry": "beverage industry",
+        "relevance_score": 8,
+        "description": "A brand offering pure coconut water, focusing on natural and organic products."
+      },
+      {
+        "company_id": "COMP_018",
+        "name": "Aloe Vera International",
+        "company_type": "distributor",
+        "website": "https://www.aloeverainternational.com",
+        "region": "Europe",
+        "industry": "beverage industry",
+        "relevance_score": 7,
+        "description": "A distributor of aloe vera products across Europe, serving various retail and food service channels."
+      },
+      {
+        "company_id": "COMP_019",
+        "name": "Tropical Sun Foods",
+        "company_type": "distributor",
+        "website": "https://www.tropicalsunfoods.com",
+        "region": "United Kingdom",
+        "industry": "beverage industry",
+        "relevance_score": 6,
+        "description": "A distributor of tropical food and beverage products, including coconut water, in the UK."
+      },
+      {
+        "company_id": "COMP_020",
+        "name": "Coco Joy",
+        "company_type": "brand",
+        "website": "https://www.cocojoy.com.au",
+        "region": "Australia",
+        "industry": "beverage industry",
+        "relevance_score": 5,
+        "description": "An Australian brand offering coconut water and coconut-based products, expanding into international markets."
+      },
+      {
+        "company_id": "COMP_021",
+        "name": "Aloe Vera World",
+        "company_type": "brand",
+        "website": "https://www.aloeveraworld.com",
+        "region": "Global",
+        "industry": "beverage industry",
+        "relevance_score": 6,
+        "description": "A global brand offering a wide range of aloe vera products, including drinks and supplements."
+      }
+    ],
+    "company_fields": [
+      {
+        "company_id": "COMP_001",
+        "company_name": "Zico Coconut Water",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "primary_field": "aloe vera drinks",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_003",
+        "company_name": "Coco Libre",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_004",
+        "company_name": "Vita Coco",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_005",
+        "company_name": "Aloe Gloe",
+        "primary_field": "aloe vera drinks",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_006",
+        "company_name": "Coconut Collaborative",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_007",
+        "company_name": "Aloe Vera of America",
+        "primary_field": "aloe vera drinks",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "primary_field": "functional beverages",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_009",
+        "company_name": "Naked Juice",
+        "primary_field": "functional beverages",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_010",
+        "company_name": "Coconut Water Company",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_011",
+        "company_name": "Aloe Vera Company",
+        "primary_field": "aloe vera drinks",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "primary_field": "functional beverages",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_013",
+        "company_name": "Brew Dr. Kombucha",
+        "primary_field": "functional beverages",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_014",
+        "company_name": "Coco & Co.",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_015",
+        "company_name": "Aloe Vera Juice Co.",
+        "primary_field": "aloe vera drinks",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_016",
+        "company_name": "Functional Beverage Company",
+        "primary_field": "functional beverages",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_017",
+        "company_name": "Pure Coconut Water",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_018",
+        "company_name": "Aloe Vera International",
+        "primary_field": "aloe vera drinks",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_019",
+        "company_name": "Tropical Sun Foods",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_020",
+        "company_name": "Coco Joy",
+        "primary_field": "coconut water",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      },
+      {
+        "company_id": "COMP_021",
+        "company_name": "Aloe Vera World",
+        "primary_field": "aloe vera drinks",
+        "sub_fields": [
+          "beverage industry"
+        ],
+        "expertise_areas": [
+          "coconut water",
+          "aloe vera drinks",
+          "functional beverages"
+        ]
+      }
+    ],
+    "company_hq": [
+      {
+        "company_id": "COMP_001",
+        "company_name": "Zico Coconut Water",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.zico.com"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.alodrink.com"
+      },
+      {
+        "company_id": "COMP_003",
+        "company_name": "Coco Libre",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.cocolibre.com"
+      },
+      {
+        "company_id": "COMP_004",
+        "company_name": "Vita Coco",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.vitacoco.com"
+      },
+      {
+        "company_id": "COMP_005",
+        "company_name": "Aloe Gloe",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.aloegloe.com"
+      },
+      {
+        "company_id": "COMP_006",
+        "company_name": "Coconut Collaborative",
+        "hq_region": "Europe",
+        "hq_country": "Europe",
+        "website": "https://www.coconutcollaborative.co.uk"
+      },
+      {
+        "company_id": "COMP_007",
+        "company_name": "Aloe Vera of America",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.aloeveraofamerica.com"
+      },
+      {
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.tropicaloasis.com"
+      },
+      {
+        "company_id": "COMP_009",
+        "company_name": "Naked Juice",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.nakedjuice.com"
+      },
+      {
+        "company_id": "COMP_010",
+        "company_name": "Coconut Water Company",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.coconutwatercompany.com"
+      },
+      {
+        "company_id": "COMP_011",
+        "company_name": "Aloe Vera Company",
+        "hq_region": "Canada",
+        "hq_country": "Canada",
+        "website": "https://www.aloeveracompany.com"
+      },
+      {
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.health-ade.com"
+      },
+      {
+        "company_id": "COMP_013",
+        "company_name": "Brew Dr. Kombucha",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.brewdrkombucha.com"
+      },
+      {
+        "company_id": "COMP_014",
+        "company_name": "Coco & Co.",
+        "hq_region": "Europe",
+        "hq_country": "Europe",
+        "website": "https://www.cocoandco.com"
+      },
+      {
+        "company_id": "COMP_015",
+        "company_name": "Aloe Vera Juice Co.",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.aloeverajuiceco.com"
+      },
+      {
+        "company_id": "COMP_016",
+        "company_name": "Functional Beverage Company",
+        "hq_region": "Canada",
+        "hq_country": "Canada",
+        "website": "https://www.functionalbeverageco.com"
+      },
+      {
+        "company_id": "COMP_017",
+        "company_name": "Pure Coconut Water",
+        "hq_region": "United States",
+        "hq_country": "United States",
+        "website": "https://www.purecoconutwater.com"
+      },
+      {
+        "company_id": "COMP_018",
+        "company_name": "Aloe Vera International",
+        "hq_region": "Europe",
+        "hq_country": "Europe",
+        "website": "https://www.aloeverainternational.com"
+      },
+      {
+        "company_id": "COMP_019",
+        "company_name": "Tropical Sun Foods",
+        "hq_region": "United Kingdom",
+        "hq_country": "United Kingdom",
+        "website": "https://www.tropicalsunfoods.com"
+      },
+      {
+        "company_id": "COMP_020",
+        "company_name": "Coco Joy",
+        "hq_region": "Australia",
+        "hq_country": "Australia",
+        "website": "https://www.cocojoy.com.au"
+      },
+      {
+        "company_id": "COMP_021",
+        "company_name": "Aloe Vera World",
+        "hq_region": "Global",
+        "hq_country": "Global",
+        "website": "https://www.aloeveraworld.com"
+      }
+    ],
+    "company_products": [],
+    "company_branches": [
+      {
+        "company_id": "COMP_001",
+        "company_name": "Zico Coconut Water",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_001",
+        "company_name": "Zico Coconut Water",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_001",
+        "company_name": "Zico Coconut Water",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_001",
+        "company_name": "Zico Coconut Water",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_003",
+        "company_name": "Coco Libre",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_003",
+        "company_name": "Coco Libre",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_003",
+        "company_name": "Coco Libre",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_003",
+        "company_name": "Coco Libre",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_004",
+        "company_name": "Vita Coco",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_004",
+        "company_name": "Vita Coco",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_004",
+        "company_name": "Vita Coco",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_004",
+        "company_name": "Vita Coco",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_005",
+        "company_name": "Aloe Gloe",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_005",
+        "company_name": "Aloe Gloe",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_005",
+        "company_name": "Aloe Gloe",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_005",
+        "company_name": "Aloe Gloe",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_006",
+        "company_name": "Coconut Collaborative",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_006",
+        "company_name": "Coconut Collaborative",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_006",
+        "company_name": "Coconut Collaborative",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_006",
+        "company_name": "Coconut Collaborative",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_007",
+        "company_name": "Aloe Vera of America",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_007",
+        "company_name": "Aloe Vera of America",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_007",
+        "company_name": "Aloe Vera of America",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_007",
+        "company_name": "Aloe Vera of America",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_009",
+        "company_name": "Naked Juice",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_009",
+        "company_name": "Naked Juice",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_009",
+        "company_name": "Naked Juice",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_009",
+        "company_name": "Naked Juice",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_010",
+        "company_name": "Coconut Water Company",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_010",
+        "company_name": "Coconut Water Company",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_010",
+        "company_name": "Coconut Water Company",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_010",
+        "company_name": "Coconut Water Company",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_011",
+        "company_name": "Aloe Vera Company",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_011",
+        "company_name": "Aloe Vera Company",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_011",
+        "company_name": "Aloe Vera Company",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_011",
+        "company_name": "Aloe Vera Company",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_013",
+        "company_name": "Brew Dr. Kombucha",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_013",
+        "company_name": "Brew Dr. Kombucha",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_013",
+        "company_name": "Brew Dr. Kombucha",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_013",
+        "company_name": "Brew Dr. Kombucha",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_014",
+        "company_name": "Coco & Co.",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_014",
+        "company_name": "Coco & Co.",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_014",
+        "company_name": "Coco & Co.",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_014",
+        "company_name": "Coco & Co.",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_015",
+        "company_name": "Aloe Vera Juice Co.",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_015",
+        "company_name": "Aloe Vera Juice Co.",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_015",
+        "company_name": "Aloe Vera Juice Co.",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_015",
+        "company_name": "Aloe Vera Juice Co.",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_016",
+        "company_name": "Functional Beverage Company",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_016",
+        "company_name": "Functional Beverage Company",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_016",
+        "company_name": "Functional Beverage Company",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_016",
+        "company_name": "Functional Beverage Company",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_017",
+        "company_name": "Pure Coconut Water",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_017",
+        "company_name": "Pure Coconut Water",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_017",
+        "company_name": "Pure Coconut Water",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_017",
+        "company_name": "Pure Coconut Water",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_018",
+        "company_name": "Aloe Vera International",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_018",
+        "company_name": "Aloe Vera International",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_018",
+        "company_name": "Aloe Vera International",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_018",
+        "company_name": "Aloe Vera International",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_019",
+        "company_name": "Tropical Sun Foods",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_019",
+        "company_name": "Tropical Sun Foods",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_019",
+        "company_name": "Tropical Sun Foods",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_019",
+        "company_name": "Tropical Sun Foods",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_020",
+        "company_name": "Coco Joy",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_020",
+        "company_name": "Coco Joy",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_020",
+        "company_name": "Coco Joy",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_020",
+        "company_name": "Coco Joy",
+        "branch_region": "Asia",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_021",
+        "company_name": "Aloe Vera World",
+        "branch_region": "United States",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_021",
+        "company_name": "Aloe Vera World",
+        "branch_region": "Canada",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_021",
+        "company_name": "Aloe Vera World",
+        "branch_region": "Europe",
+        "is_target_market": true
+      },
+      {
+        "company_id": "COMP_021",
+        "company_name": "Aloe Vera World",
+        "branch_region": "Asia",
+        "is_target_market": true
+      }
+    ]
+  }
+}

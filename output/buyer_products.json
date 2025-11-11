@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://www.naturalgrocers.com/store-directory",
+    "scraped_at": "2025-11-08T13:35:16.490468+00:00",
+    "product_name": "Natural Grocers Store Directory",
+    "ingredients": null,
+    "description": "Enter your e-mail address.",
+    "volume_ml": null,
+    "brand": "Natural Grocers",
+    "buyer_name": "Natural Grocers",
+    "buyer_type": "retailer",
+    "buyer_region": "United States",
+    "relevance_score": 8,
+    "data_type": "buyer_product_portfolio"
+  },
+  {
+    "url": "https://www.nielsenmassey.com/products",
+    "scraped_at": "2025-11-08T13:36:11.999830+00:00",
+    "product_name": "product",
+    "ingredients": null,
+    "description": "Necessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.",
+    "volume_ml": null,
+    "brand": "Nielsen-Massey Vanillas",
+    "buyer_name": "Nielsen-Massey Vanillas",
+    "buyer_type": "distributor",
+    "buyer_region": "United States",
+    "relevance_score": 7,
+    "data_type": "buyer_product_portfolio"
+  }
+]
