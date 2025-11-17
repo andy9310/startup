@@ -1,40 +1,24 @@
 {
   "metadata": {
-    "generated_at": "2025-11-11T02:57:10.348789+00:00",
+    "generated_at": "2025-11-17T03:07:02.495915+00:00",
     "total_policies": 0,
     "target_countries": [
-      "Western United States",
-      "Cambodia",
-      "Canada",
-      "Hong Kong",
-      "China",
-      "Guam",
       "Ireland",
-      "Taiwan",
+      "Guam",
+      "Canada",
       "Central Canada",
-      "United States"
+      "Hong Kong",
+      "Cambodia",
+      "Western United States",
+      "Taiwan",
+      "United States",
+      "China"
     ],
     "country_pairs": 0
   },
   "trade_routes": [],
   "summary_by_country": {
-    "Western United States": {
-      "total_policies": 0,
-      "policy_types": []
-    },
-    "Cambodia": {
-      "total_policies": 0,
-      "policy_types": []
-    },
-    "Canada": {
-      "total_policies": 0,
-      "policy_types": []
-    },
-    "Hong Kong": {
-      "total_policies": 0,
-      "policy_types": []
-    },
-    "China": {
+    "Ireland": {
       "total_policies": 0,
       "policy_types": []
     },
@@ -42,11 +26,7 @@
       "total_policies": 0,
       "policy_types": []
     },
-    "Ireland": {
-      "total_policies": 0,
-      "policy_types": []
-    },
-    "Taiwan": {
+    "Canada": {
       "total_policies": 0,
       "policy_types": []
     },
@@ -54,7 +34,27 @@
       "total_policies": 0,
       "policy_types": []
     },
+    "Hong Kong": {
+      "total_policies": 0,
+      "policy_types": []
+    },
+    "Cambodia": {
+      "total_policies": 0,
+      "policy_types": []
+    },
+    "Western United States": {
+      "total_policies": 0,
+      "policy_types": []
+    },
+    "Taiwan": {
+      "total_policies": 0,
+      "policy_types": []
+    },
     "United States": {
+      "total_policies": 0,
+      "policy_types": []
+    },
+    "China": {
       "total_policies": 0,
       "policy_types": []
     }

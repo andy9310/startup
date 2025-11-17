@@ -3,123 +3,223 @@
   "tariffs": [
     {
       "source": "Manual Lookup Required",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
-      "country": "Western United States",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
+      "country": "Ireland",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:20.834816+00:00",
+      "effective_date": "2025-11-17T03:05:58.098295+00:00",
       "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
     },
     {
-      "source": "Cambodia Customs Reference",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
-      "country": "Cambodia",
-      "tariff_rate": "7-15%",
-      "tariff_type": "MFN (Estimated)",
-      "effective_date": "2025-11-11T02:55:22.555472+00:00",
-      "notes": "Typical rate for HS 2009. Verify at https://atr.asean.org/"
+      "source": "Manual Lookup Required",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
+      "country": "Guam",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:05:59.045148+00:00",
+      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
     },
     {
       "source": "Manual Lookup Required",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
       "country": "Canada",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:24.775478+00:00",
+      "effective_date": "2025-11-17T03:06:01.632459+00:00",
+      "notes": "API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
+      "country": "Central Canada",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:03.596858+00:00",
       "notes": "API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
     },
     {
       "source": "Hong Kong Customs",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
       "country": "Hong Kong",
       "tariff_rate": "0%",
       "tariff_type": "Free Port",
-      "effective_date": "2025-11-11T02:55:25.343521+00:00",
+      "effective_date": "2025-11-17T03:06:04.167888+00:00",
       "notes": "Hong Kong is a free port with no tariffs on most imported goods"
     },
     {
-      "source": "Manual Lookup Required",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
-      "country": "China",
-      "tariff_rate": "N/A",
-      "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:43.278804+00:00",
-      "notes": "API not available. Check manually at: http://english.customs.gov.cn/"
+      "source": "Cambodia Customs Reference",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
+      "country": "Cambodia",
+      "tariff_rate": "7-15%",
+      "tariff_type": "MFN (Estimated)",
+      "effective_date": "2025-11-17T03:06:05.302791+00:00",
+      "notes": "Typical rate for HS 2009. Verify at https://atr.asean.org/"
     },
     {
       "source": "Manual Lookup Required",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
-      "country": "Guam",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
+      "country": "Western United States",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:44.350083+00:00",
-      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
-    },
-    {
-      "source": "Manual Lookup Required",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
-      "country": "Ireland",
-      "tariff_rate": "N/A",
-      "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:47.026803+00:00",
+      "effective_date": "2025-11-17T03:06:06.295213+00:00",
       "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
     },
     {
       "source": "Taiwan Customs Reference",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
       "country": "Taiwan",
       "tariff_rate": "20-25%",
       "tariff_type": "General (Estimated)",
-      "effective_date": "2025-11-11T02:55:50.038909+00:00",
+      "effective_date": "2025-11-17T03:06:09.344056+00:00",
       "notes": "Typical rate for HS 2009. Verify at https://portal.sw.nat.gov.tw/"
     },
     {
       "source": "Manual Lookup Required",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
-      "country": "Central Canada",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
+      "country": "United States",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:51.798056+00:00",
+      "effective_date": "2025-11-17T03:06:10.275062+00:00",
+      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
+    },
+    {
+      "source": "China Customs Reference",
+      "hs_code": "2009.89",
+      "product_type": "Coconut Water",
+      "country": "China",
+      "tariff_rate": "15-30%",
+      "tariff_type": "MFN (Estimated)",
+      "effective_date": "2025-11-17T03:06:13.274858+00:00",
+      "notes": "Typical range for HS 2009. Verify at http://english.customs.gov.cn/"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Ireland",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:15.310220+00:00",
+      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Guam",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:16.286031+00:00",
+      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Canada",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:17.952934+00:00",
       "notes": "API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
     },
     {
       "source": "Manual Lookup Required",
-      "hs_code": "2009.11",
-      "product_type": "Coconut Milk and Coconut Water",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Central Canada",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:20.823286+00:00",
+      "notes": "API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
+    },
+    {
+      "source": "Hong Kong Customs",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Hong Kong",
+      "tariff_rate": "0%",
+      "tariff_type": "Free Port",
+      "effective_date": "2025-11-17T03:06:21.353182+00:00",
+      "notes": "Hong Kong is a free port with no tariffs on most imported goods"
+    },
+    {
+      "source": "Cambodia Customs Reference",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Cambodia",
+      "tariff_rate": "7-15%",
+      "tariff_type": "MFN (Estimated)",
+      "effective_date": "2025-11-17T03:06:22.403762+00:00",
+      "notes": "Typical rate for HS 2202. Verify at https://atr.asean.org/"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Western United States",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:23.419552+00:00",
+      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
+    },
+    {
+      "source": "Taiwan Customs Reference",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "Taiwan",
+      "tariff_rate": "20%",
+      "tariff_type": "General (Estimated)",
+      "effective_date": "2025-11-17T03:06:26.373001+00:00",
+      "notes": "Typical rate for HS 2202. Verify at https://portal.sw.nat.gov.tw/"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
       "country": "United States",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:52.797996+00:00",
+      "effective_date": "2025-11-17T03:06:28.500083+00:00",
+      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
+    },
+    {
+      "source": "China Customs Reference",
+      "hs_code": "2202.99",
+      "product_type": "Non-Dairy Coconut Milk",
+      "country": "China",
+      "tariff_rate": "15-20%",
+      "tariff_type": "MFN (Estimated)",
+      "effective_date": "2025-11-17T03:06:29.879521+00:00",
+      "notes": "Typical range for HS 2202. Verify at http://english.customs.gov.cn/"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2009.90",
+      "product_type": "Aloe Vera Beverages",
+      "country": "Ireland",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:31.915254+00:00",
       "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
     },
     {
       "source": "Manual Lookup Required",
       "hs_code": "2009.90",
       "product_type": "Aloe Vera Beverages",
-      "country": "Western United States",
+      "country": "Guam",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:54.307999+00:00",
+      "effective_date": "2025-11-17T03:06:32.827417+00:00",
       "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
-    },
-    {
-      "source": "Cambodia Customs Reference",
-      "hs_code": "2009.90",
-      "product_type": "Aloe Vera Beverages",
-      "country": "Cambodia",
-      "tariff_rate": "7-15%",
-      "tariff_type": "MFN (Estimated)",
-      "effective_date": "2025-11-11T02:55:55.406273+00:00",
-      "notes": "Typical rate for HS 2009. Verify at https://atr.asean.org/"
     },
     {
       "source": "Manual Lookup Required",
@@ -128,7 +228,17 @@
       "country": "Canada",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:55:57.119016+00:00",
+      "effective_date": "2025-11-17T03:06:34.539757+00:00",
+      "notes": "API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
+    },
+    {
+      "source": "Manual Lookup Required",
+      "hs_code": "2009.90",
+      "product_type": "Aloe Vera Beverages",
+      "country": "Central Canada",
+      "tariff_rate": "N/A",
+      "tariff_type": "N/A",
+      "effective_date": "2025-11-17T03:06:36.365735+00:00",
       "notes": "API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
     },
     {
@@ -138,37 +248,27 @@
       "country": "Hong Kong",
       "tariff_rate": "0%",
       "tariff_type": "Free Port",
-      "effective_date": "2025-11-11T02:55:58.307143+00:00",
+      "effective_date": "2025-11-17T03:06:36.885854+00:00",
       "notes": "Hong Kong is a free port with no tariffs on most imported goods"
     },
     {
-      "source": "Manual Lookup Required",
+      "source": "Cambodia Customs Reference",
       "hs_code": "2009.90",
       "product_type": "Aloe Vera Beverages",
-      "country": "China",
-      "tariff_rate": "N/A",
-      "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:56:30.845591+00:00",
-      "notes": "API not available. Check manually at: http://english.customs.gov.cn/"
+      "country": "Cambodia",
+      "tariff_rate": "7-15%",
+      "tariff_type": "MFN (Estimated)",
+      "effective_date": "2025-11-17T03:06:37.951315+00:00",
+      "notes": "Typical rate for HS 2009. Verify at https://atr.asean.org/"
     },
     {
       "source": "Manual Lookup Required",
       "hs_code": "2009.90",
       "product_type": "Aloe Vera Beverages",
-      "country": "Guam",
+      "country": "Western United States",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:56:31.967163+00:00",
-      "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
-    },
-    {
-      "source": "Manual Lookup Required",
-      "hs_code": "2009.90",
-      "product_type": "Aloe Vera Beverages",
-      "country": "Ireland",
-      "tariff_rate": "N/A",
-      "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:56:33.503991+00:00",
+      "effective_date": "2025-11-17T03:06:39.126105+00:00",
       "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
     },
     {
@@ -178,18 +278,8 @@
       "country": "Taiwan",
       "tariff_rate": "20-25%",
       "tariff_type": "General (Estimated)",
-      "effective_date": "2025-11-11T02:56:36.424074+00:00",
+      "effective_date": "2025-11-17T03:06:42.122517+00:00",
       "notes": "Typical rate for HS 2009. Verify at https://portal.sw.nat.gov.tw/"
-    },
-    {
-      "source": "Manual Lookup Required",
-      "hs_code": "2009.90",
-      "product_type": "Aloe Vera Beverages",
-      "country": "Central Canada",
-      "tariff_rate": "N/A",
-      "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:56:38.225356+00:00",
-      "notes": "API not available. Check manually at: https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/menu-eng.html"
     },
     {
       "source": "Manual Lookup Required",
@@ -198,30 +288,41 @@
       "country": "United States",
       "tariff_rate": "N/A",
       "tariff_type": "N/A",
-      "effective_date": "2025-11-11T02:56:39.517272+00:00",
+      "effective_date": "2025-11-17T03:06:43.170640+00:00",
       "notes": "API not available. Check manually at: https://www.wto.org/english/tratop_e/tariffs_e/tariff_data_e.htm"
+    },
+    {
+      "source": "China Customs Reference",
+      "hs_code": "2009.90",
+      "product_type": "Aloe Vera Beverages",
+      "country": "China",
+      "tariff_rate": "15-30%",
+      "tariff_type": "MFN (Estimated)",
+      "effective_date": "2025-11-17T03:06:44.533167+00:00",
+      "notes": "Typical range for HS 2009. Verify at http://english.customs.gov.cn/"
     }
   ],
   "keywords": [
-    "sweetener",
     "coconut water",
+    "sweetener",
     "coconut",
     "preservative"
   ],
   "target_countries": [
-    "Western United States",
-    "Cambodia",
-    "Canada",
-    "Hong Kong",
-    "China",
-    "Guam",
     "Ireland",
-    "Taiwan",
+    "Guam",
+    "Canada",
     "Central Canada",
-    "United States"
+    "Hong Kong",
+    "Cambodia",
+    "Western United States",
+    "Taiwan",
+    "United States",
+    "China"
   ],
   "hs_codes": {
-    "Coconut Milk and Coconut Water": "2009.11",
+    "Coconut Water": "2009.89",
+    "Non-Dairy Coconut Milk": "2202.99",
     "Aloe Vera Beverages": "2009.90"
   }
 }

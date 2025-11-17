@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2025-11-11T02:57:10.347784+00:00",
+    "generated_at": "2025-11-17T03:07:02.493382+00:00",
     "industry": "beverage industry",
     "total_companies": 21,
-    "total_products_scraped": 0
+    "total_products_scraped": 49
   },
   "tables": {
     "company_basic_info": [
@@ -15,7 +15,9 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 9,
-        "description": "Zico is a well-known brand of coconut water in the U.S. market, offering a variety of flavors and products."
+        "description": "Zico Coconut Water offers a focused portfolio centered around coconut water, featuring three distinct varieties: PURE Organic, Natural, and Chocolate. Each product emphasizes hydration and natural ingredients, appealing to health-conscious consumers seeking refreshing and flavorful options. The inclusion of an organic variant highlights the brand's commitment to wellness and quality, while the unique Chocolate flavor adds a creative twist to traditional coconut water offerings. Positioned for everyday hydration, Zico caters to a diverse audience looking for both classic and innovative coconut water experiences.",
+        "scraping_status": "success",
+        "products_scraped": 3
       },
       {
         "company_id": "COMP_002",
@@ -25,7 +27,9 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 9,
-        "description": "Alo Drink specializes in aloe vera beverages and is a popular choice among health-conscious consumers."
+        "description": "Alo Drink specializes in a diverse range of aloe vera beverages, emphasizing natural ingredients and unique flavor combinations. Their product lineup includes both traditional aloe drinks and innovative blends featuring fruits like mango, watermelon, and pomegranate, catering to health-conscious consumers. With a focus on purity, many offerings are crafted from real fruit pulp and contain no artificial additives, appealing to those seeking wholesome hydration. The portfolio also features organic options and functional beverages infused with collagen, positioning Alo as a go-to brand for everyday wellness and refreshment.",
+        "scraping_status": "success",
+        "products_scraped": 20
       },
       {
         "company_id": "COMP_003",
@@ -35,7 +39,9 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 8,
-        "description": "Coco Libre offers organic coconut water and is known for its commitment to quality and sustainability."
+        "description": "Coco Libre specializes in coconut water, offering a refreshing and hydrating beverage option in the United States. With a focus on natural ingredients, their products cater to health-conscious consumers seeking everyday hydration. While specific details on flavors and packaging are not provided, the brand's commitment to quality positions it as a go-to choice for those looking to incorporate functional beverages into their lifestyle.",
+        "scraping_status": "success",
+        "products_scraped": 2
       },
       {
         "company_id": "COMP_004",
@@ -45,7 +51,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 10,
-        "description": "Vita Coco is one of the leading coconut water brands in the U.S., known for its wide distribution and variety of flavors."
+        "description": "Vita Coco is one of the leading coconut water brands in the U.S., known for its wide distribution and variety of flavors.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_005",
@@ -55,7 +64,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 8,
-        "description": "Aloe Gloe offers organic aloe vera drinks and is focused on health and wellness."
+        "description": "Aloe Gloe offers organic aloe vera drinks and is focused on health and wellness.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_006",
@@ -65,7 +77,10 @@
         "region": "Europe",
         "industry": "beverage industry",
         "relevance_score": 7,
-        "description": "A UK-based brand that offers coconut-based products, including coconut water and desserts."
+        "description": "A UK-based brand that offers coconut-based products, including coconut water and desserts.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_007",
@@ -75,7 +90,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 7,
-        "description": "Aloe Vera of America produces a range of aloe vera products, including drinks and supplements."
+        "description": "Aloe Vera of America produces a range of aloe vera products, including drinks and supplements.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_008",
@@ -85,7 +103,9 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 6,
-        "description": "Tropical Oasis offers a variety of health-focused beverages, including aloe vera and coconut water."
+        "description": "Tropical Oasis specializes in functional beverages, offering a diverse range of liquid multivitamins tailored for various demographics, including men, women, and children. Their products emphasize maximum absorption and nutritional support, featuring premium vitamins, minerals, and herbal blends designed to enhance energy, immunity, and overall wellness. Additionally, the portfolio includes specialized supplements like a joint health formula and potent biotin drops for hair growth, all presented in convenient liquid formats. This focus on health and vitality positions Tropical Oasis as a go-to brand for consumers seeking effective and easily digestible nutritional solutions.",
+        "scraping_status": "success",
+        "products_scraped": 6
       },
       {
         "company_id": "COMP_009",
@@ -95,7 +115,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 5,
-        "description": "Naked Juice offers a range of smoothies and functional beverages, appealing to health-conscious consumers."
+        "description": "Naked Juice offers a range of smoothies and functional beverages, appealing to health-conscious consumers.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_010",
@@ -105,7 +128,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 8,
-        "description": "A distributor specializing in coconut water products, providing a variety of brands to retailers."
+        "description": "A distributor specializing in coconut water products, providing a variety of brands to retailers.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_011",
@@ -115,7 +141,10 @@
         "region": "Canada",
         "industry": "beverage industry",
         "relevance_score": 7,
-        "description": "A Canadian distributor focused on aloe vera products, serving various retail channels."
+        "description": "A Canadian distributor focused on aloe vera products, serving various retail channels.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_012",
@@ -125,7 +154,9 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 5,
-        "description": "Health-Ade specializes in kombucha but also offers functional beverages that appeal to health-conscious consumers."
+        "description": "Health-Ade Kombucha specializes in functional beverages, prominently featuring its Fan Favorite Variety Pack, which showcases a range of flavors designed to cater to diverse consumer preferences. The products are crafted with a focus on organic ingredients and functional benefits, appealing to health-conscious individuals seeking everyday wellness solutions. With a strong presence in the United States, Health-Ade positions itself as a go-to brand for those looking to enhance their hydration experience with flavorful, gut-friendly options.",
+        "scraping_status": "success",
+        "products_scraped": 18
       },
       {
         "company_id": "COMP_013",
@@ -135,7 +166,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 5,
-        "description": "Brew Dr. Kombucha offers a variety of kombucha flavors and is popular in the health beverage market."
+        "description": "Brew Dr. Kombucha offers a variety of kombucha flavors and is popular in the health beverage market.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_014",
@@ -145,7 +179,10 @@
         "region": "Europe",
         "industry": "beverage industry",
         "relevance_score": 6,
-        "description": "A European brand offering premium coconut water products, focusing on quality and taste."
+        "description": "A European brand offering premium coconut water products, focusing on quality and taste.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_015",
@@ -155,7 +192,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 7,
-        "description": "A manufacturer of aloe vera juice and drinks, catering to health-focused consumers."
+        "description": "A manufacturer of aloe vera juice and drinks, catering to health-focused consumers.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_016",
@@ -165,7 +205,10 @@
         "region": "Canada",
         "industry": "beverage industry",
         "relevance_score": 6,
-        "description": "A distributor specializing in functional beverages, including health drinks and wellness products."
+        "description": "A distributor specializing in functional beverages, including health drinks and wellness products.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_017",
@@ -175,7 +218,10 @@
         "region": "United States",
         "industry": "beverage industry",
         "relevance_score": 8,
-        "description": "A brand offering pure coconut water, focusing on natural and organic products."
+        "description": "A brand offering pure coconut water, focusing on natural and organic products.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_018",
@@ -185,7 +231,10 @@
         "region": "Europe",
         "industry": "beverage industry",
         "relevance_score": 7,
-        "description": "A distributor of aloe vera products across Europe, serving various retail and food service channels."
+        "description": "A distributor of aloe vera products across Europe, serving various retail and food service channels.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_019",
@@ -195,7 +244,10 @@
         "region": "United Kingdom",
         "industry": "beverage industry",
         "relevance_score": 6,
-        "description": "A distributor of tropical food and beverage products, including coconut water, in the UK."
+        "description": "A distributor of tropical food and beverage products, including coconut water, in the UK.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       },
       {
         "company_id": "COMP_020",
@@ -205,7 +257,9 @@
         "region": "Australia",
         "industry": "beverage industry",
         "relevance_score": 5,
-        "description": "An Australian brand offering coconut water and coconut-based products, expanding into international markets."
+        "description": "An Australian brand offering coconut water and coconut-based products, expanding into international markets.",
+        "scraping_status": "not_scraped",
+        "products_scraped": 0
       },
       {
         "company_id": "COMP_021",
@@ -215,7 +269,10 @@
         "region": "Global",
         "industry": "beverage industry",
         "relevance_score": 6,
-        "description": "A global brand offering a wide range of aloe vera products, including drinks and supplements."
+        "description": "A global brand offering a wide range of aloe vera products, including drinks and supplements.",
+        "scraping_status": "no_products",
+        "products_scraped": 0,
+        "scraping_note": "Website scraped but no products extracted"
       }
     ],
     "company_fields": [
@@ -497,657 +554,706 @@
       {
         "company_id": "COMP_001",
         "company_name": "Zico Coconut Water",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.zico.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.zico.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_002",
         "company_name": "Alo Drink",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.alodrink.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.alodrink.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_003",
         "company_name": "Coco Libre",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.cocolibre.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.cocolibre.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_004",
         "company_name": "Vita Coco",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.vitacoco.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.vitacoco.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_005",
         "company_name": "Aloe Gloe",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.aloegloe.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.aloegloe.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_006",
         "company_name": "Coconut Collaborative",
-        "hq_region": "Europe",
+        "hq_city": null,
         "hq_country": "Europe",
-        "website": "https://www.coconutcollaborative.co.uk"
+        "hq_region": "Europe",
+        "hq_address": null,
+        "website": "https://www.coconutcollaborative.co.uk",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_007",
         "company_name": "Aloe Vera of America",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.aloeveraofamerica.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.aloeveraofamerica.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_008",
         "company_name": "Tropical Oasis",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.tropicaloasis.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.tropicaloasis.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_009",
         "company_name": "Naked Juice",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.nakedjuice.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.nakedjuice.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_010",
         "company_name": "Coconut Water Company",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.coconutwatercompany.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.coconutwatercompany.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_011",
         "company_name": "Aloe Vera Company",
-        "hq_region": "Canada",
+        "hq_city": null,
         "hq_country": "Canada",
-        "website": "https://www.aloeveracompany.com"
+        "hq_region": "Canada",
+        "hq_address": null,
+        "website": "https://www.aloeveracompany.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_012",
         "company_name": "Health-Ade Kombucha",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.health-ade.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.health-ade.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_013",
         "company_name": "Brew Dr. Kombucha",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.brewdrkombucha.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.brewdrkombucha.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_014",
         "company_name": "Coco & Co.",
-        "hq_region": "Europe",
+        "hq_city": null,
         "hq_country": "Europe",
-        "website": "https://www.cocoandco.com"
+        "hq_region": "Europe",
+        "hq_address": null,
+        "website": "https://www.cocoandco.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_015",
         "company_name": "Aloe Vera Juice Co.",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.aloeverajuiceco.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.aloeverajuiceco.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_016",
         "company_name": "Functional Beverage Company",
-        "hq_region": "Canada",
+        "hq_city": null,
         "hq_country": "Canada",
-        "website": "https://www.functionalbeverageco.com"
+        "hq_region": "Canada",
+        "hq_address": null,
+        "website": "https://www.functionalbeverageco.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_017",
         "company_name": "Pure Coconut Water",
-        "hq_region": "United States",
+        "hq_city": null,
         "hq_country": "United States",
-        "website": "https://www.purecoconutwater.com"
+        "hq_region": "United States",
+        "hq_address": null,
+        "website": "https://www.purecoconutwater.com",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_018",
         "company_name": "Aloe Vera International",
-        "hq_region": "Europe",
+        "hq_city": null,
         "hq_country": "Europe",
-        "website": "https://www.aloeverainternational.com"
+        "hq_region": "Europe",
+        "hq_address": null,
+        "website": "https://www.aloeverainternational.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_019",
         "company_name": "Tropical Sun Foods",
-        "hq_region": "United Kingdom",
+        "hq_city": null,
         "hq_country": "United Kingdom",
-        "website": "https://www.tropicalsunfoods.com"
+        "hq_region": "United Kingdom",
+        "hq_address": null,
+        "website": "https://www.tropicalsunfoods.com",
+        "extraction_confidence": "error"
       },
       {
         "company_id": "COMP_020",
         "company_name": "Coco Joy",
-        "hq_region": "Australia",
+        "hq_city": null,
         "hq_country": "Australia",
-        "website": "https://www.cocojoy.com.au"
+        "hq_region": "Australia",
+        "hq_address": null,
+        "website": "https://www.cocojoy.com.au",
+        "extraction_confidence": "none"
       },
       {
         "company_id": "COMP_021",
         "company_name": "Aloe Vera World",
-        "hq_region": "Global",
+        "hq_city": null,
         "hq_country": "Global",
-        "website": "https://www.aloeveraworld.com"
+        "hq_region": "Global",
+        "hq_address": null,
+        "website": "https://www.aloeveraworld.com",
+        "extraction_confidence": "error"
       }
     ],
-    "company_products": [],
-    "company_branches": [
+    "company_products": [
       {
         "company_id": "COMP_001",
         "company_name": "Zico Coconut Water",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_001",
-        "company_name": "Zico Coconut Water",
-        "branch_region": "Canada",
-        "is_target_market": true
+        "product_name": "PURE Organic",
+        "product_url": "https://www.zico.com/products/pure-organic",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:34.812838+00:00"
       },
       {
         "company_id": "COMP_001",
         "company_name": "Zico Coconut Water",
-        "branch_region": "Europe",
-        "is_target_market": true
+        "product_name": "Natural",
+        "product_url": "https://www.zico.com/products/zico-natural",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:36.346137+00:00"
       },
       {
         "company_id": "COMP_001",
         "company_name": "Zico Coconut Water",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "product_name": "Chocolate",
+        "product_url": "https://www.zico.com/products/zico-chocolate",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:37.870428+00:00"
       },
       {
         "company_id": "COMP_002",
         "company_name": "Alo Drink",
-        "branch_region": "United States",
-        "is_target_market": true
+        "product_name": "Find Your\nALO®Flavor",
+        "product_url": "https://www.alodrink.com/products",
+        "price": null,
+        "ingredients": "Savor the purity of our line of all natural, handcrafted juices featuring real fruit pulp.\nEach of our exotic fruit juices is extracted from ripe, succulent fruits, not made from concentrate. With no artificial colors, preservatives, or sweeteners, ALO’s line of 100% juices is an uncompromised celebration of nature’s goodness!Learn More",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:39.195061+00:00"
       },
       {
         "company_id": "COMP_002",
         "company_name": "Alo Drink",
-        "branch_region": "Canada",
-        "is_target_market": true
+        "product_name": "ALO®Original",
+        "product_url": "https://www.alodrink.com/products/discover-alo-original/",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:40.201101+00:00"
       },
       {
         "company_id": "COMP_002",
         "company_name": "Alo Drink",
-        "branch_region": "Europe",
-        "is_target_market": true
+        "product_name": "ALO OriginalExposedAloe Vera + Honey",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-exposed",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Honey, Citric Acid, Ascorbic Acid, Calcium Lactate, Natural Flavors.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:41.191025+00:00"
       },
       {
         "company_id": "COMP_002",
         "company_name": "Alo Drink",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "product_name": "ALO OriginalAllureAloe Vera + Mangosteen + Mango",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-allure",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice,\r\nAloe Vera Pulp, Cane Sugar, Mangosteen Juice\r\nFrom Concentrate, Mango Juice, Citric Acid, Ascorbic Acid, Natural Flavors, Calcium Lactate, Beta-Carotene (Color).",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:42.136294+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalAppealAloe Vera + Pomelo + Lemon + Pink Grapefruit",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-appeal",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Pomelo Juice From Concentrate, Pink Grapefruit Juice From Concentrate, Lemon Juice From Concentrate, Citric Acid, Natural Flavors, Ascorbic Acid, Calcium Lactate.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:43.124300+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalAwakenAloe Vera + Wheatgrass",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-awaken",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Wheatgrass Extract, Citric Acid, Natural Flavors, Ascorbic Acid, Calcium Lactate, Turmeric Root Extract (Color).",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:44.053592+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalComfortAloe Vera + Watermelon + Peach",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-comfort",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Peach Juice From Concentrate, Watermelon Juice, Citric Acid, Natural Flavors, Ascorbic Acid, Calcium Lactate, Grape Skin Extract (Color).",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:45.089498+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalCrispAloe Vera + Fuji Apple + Pear",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-crisp",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Apple Juice From Concentrate, Cane Sugar, Pear Juice From Concentrate, Citric Acid, Natural Flavors, Ascorbic Acid, Calcium Lactate.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:46.076201+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalEnrichAloe Vera + Pomegranate + Cranberry",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-enrich",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Pomegranate Juice From Concentrate, Cranberry Juice From Concentrate, Grape Juice From Concentrate, Citric Acid, Natural Flavors, Ascorbic Acid, Calcium Lactate, Grape Skin Extract (Color).",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:47.056840+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalSpringAloe Vera + Mixed Berries",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-spring/",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Mix Berry Juice From Concentrate (Blueberry Juice, Cranberry Juice, Red Grape Juice, White Grape Juice, Yumberry Juice, Mulberry Juice), Red Grape Juice From Concentrate, Apple Juice From Concentrate, Natural Flavors, Citric Acid, Calcium Lactate, Ascorbic Acid, Grape Skin Extract (Color).",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:48.054401+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalBlushAloe Vera + Strawberry",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-blush",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Strawberry Juice From Concentrate, Natural Flavors, Citric Acid, Calcium Lactate, Ascorbic Acid, Grape Skin Extract (Color).",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:49.035170+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OriginalBlueAloe Vera + Blueberry",
+        "product_url": "https://www.alodrink.com/products/alo-original/alo-blue",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Cane Sugar, Blueberry Juice From Concentrate, Red Grape Juice From Concentrate, Citric Acid, Natural Flavors, Calcium Lactate, Ascorbic Acid, Grape Skin Extract (Color).",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:49.993847+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO Original CansAllureAloe Vera + Mangosteen + Mango",
+        "product_url": "https://www.alodrink.com/products/alo-original-cans/allure-can",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Mangosteen Juice, Mango Juice, Cane Sugar, Citric Acid, Natural Flavors, Stevia Leaf Extract.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:51.023652+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO Original CansComfortAloe Vera + Watermelon + Peach",
+        "product_url": "https://www.alodrink.com/products/alo-original-cans/comfort-can",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Aloe Vera Pulp, Watermelon Juice, Cane Sugar, Peach Juice, Citric Acid, Natural Flavors, Stevia Leaf Extract.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:51.956696+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO®Organic",
+        "product_url": "https://www.alodrink.com/products/discover-alo-organic/",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:52.933950+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OrganicWhite GrapeAloe Vera + White Grape",
+        "product_url": "https://www.alodrink.com/products/alo-organic/alo-white-grape-organic/",
+        "price": null,
+        "ingredients": "Purified Water, Organic Aloe Vera Juice, Organic Aloe Vera Pulp, Natural Flavors, Citric Acid, Ascorbic Acid, Organic Monk Fruit Extract, Organic Stevia Leaf Extract.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:53.995056+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO OrganicPeach + PlumAloe Vera + Peach + Plum",
+        "product_url": "https://www.alodrink.com/products/alo-organic/alo-peach-plum-organic/",
+        "price": null,
+        "ingredients": "Purified Water, Organic Aloe Vera Juice, Organic Aloe Vera Pulp, Natural Flavors, Citric Acid, Ascorbic Acid, Organic Monk Fruit Extract, Organic Stevia Leaf Extract.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:55.189582+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO®100% Juice",
+        "product_url": "https://www.alodrink.com/products/discover-alo-100-percent-juice/",
+        "price": null,
+        "ingredients": "Savor the purity of our line of all natural, handcrafted juices featuring real fruit pulp.\nEach of our exotic fruit juices is extracted from ripe, succulent fruits, not made from concentrate. With no artificial colors, preservatives, or sweeteners, ALO’s line of 100% juices is an uncompromised celebration of nature’s goodness!",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:56.218115+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO®Jèn",
+        "product_url": "https://www.alodrink.com/products/discover-alo-jen/",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:57.196623+00:00"
+      },
+      {
+        "company_id": "COMP_002",
+        "company_name": "Alo Drink",
+        "product_name": "ALO JènPeach & PlumPeach & Plum",
+        "product_url": "https://www.alodrink.com/products/alo-jen/peach-plum",
+        "price": null,
+        "ingredients": "Purified Water, Aloe Vera Juice, Cane Sugar, Marine Collagen Peptides, Natural Flavors, Citric Acid, Ascorbic Acid, Stevia Leaf Extract.",
+        "description": null,
+        "scraped_at": "2025-11-17T03:02:58.187885+00:00"
       },
       {
         "company_id": "COMP_003",
         "company_name": "Coco Libre",
-        "branch_region": "United States",
-        "is_target_market": true
+        "product_name": "CocoLibre.com",
+        "product_url": "https://www.cocolibre.com/products",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:03:00.918223+00:00"
       },
       {
         "company_id": "COMP_003",
         "company_name": "Coco Libre",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_003",
-        "company_name": "Coco Libre",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_003",
-        "company_name": "Coco Libre",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_004",
-        "company_name": "Vita Coco",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_004",
-        "company_name": "Vita Coco",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_004",
-        "company_name": "Vita Coco",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_004",
-        "company_name": "Vita Coco",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_005",
-        "company_name": "Aloe Gloe",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_005",
-        "company_name": "Aloe Gloe",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_005",
-        "company_name": "Aloe Gloe",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_005",
-        "company_name": "Aloe Gloe",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_006",
-        "company_name": "Coconut Collaborative",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_006",
-        "company_name": "Coconut Collaborative",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_006",
-        "company_name": "Coconut Collaborative",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_006",
-        "company_name": "Coconut Collaborative",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_007",
-        "company_name": "Aloe Vera of America",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_007",
-        "company_name": "Aloe Vera of America",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_007",
-        "company_name": "Aloe Vera of America",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_007",
-        "company_name": "Aloe Vera of America",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "product_name": "CocoLibre.com",
+        "product_url": "https://www.cocolibre.com/products#main",
+        "price": null,
+        "ingredients": null,
+        "description": null,
+        "scraped_at": "2025-11-17T03:03:02.976438+00:00"
       },
       {
         "company_id": "COMP_008",
         "company_name": "Tropical Oasis",
-        "branch_region": "United States",
-        "is_target_market": true
+        "product_name": "Mega Premium Liquid Multivitamin and Mineral Supplement - 32oz, 32serv",
+        "product_url": "https://www.tropicaloasis.com/products/tropical-oasis-mega-premium-multivitamin-with-minerals",
+        "price": null,
+        "ingredients": null,
+        "description": "32oz | 32 Servings Tired of weak pills that barely absorb? Maximum Straight Mega Multi-Vitamin Liquid delivers supercharged nutrients for maximum absorption and fast results . Packed with essential vitamins, minerals, and antioxidants , it boosts energy, strengthens immunity, and fills nutritional gaps —because your body deserves more than the bare minimum. Ditch the pills. Feel the difference. Thrive.",
+        "scraped_at": "2025-11-17T03:04:17.889407+00:00"
       },
       {
         "company_id": "COMP_008",
         "company_name": "Tropical Oasis",
-        "branch_region": "Canada",
-        "is_target_market": true
+        "product_name": "Women's Premium Liquid Multivitamin, Superfood, & Herbal Blend -- 32 fl oz, 32 serv.",
+        "product_url": "https://www.tropicaloasis.com/products/womens-premium-multi-vitamin",
+        "price": null,
+        "ingredients": null,
+        "description": "Our Best Selling Women's Liquid Multivitamin! Packed with premium vitamins, minerals, herbs, and superfoods to help you give your body the nutrients it needs",
+        "scraped_at": "2025-11-17T03:04:19.360259+00:00"
       },
       {
         "company_id": "COMP_008",
         "company_name": "Tropical Oasis",
-        "branch_region": "Europe",
-        "is_target_market": true
+        "product_name": "Men's Mega Liquid Multivitamin - 32 serv",
+        "product_url": "https://www.tropicaloasis.com/products/mens-premium-multi-vitamin",
+        "price": null,
+        "ingredients": null,
+        "description": "Provide Important Nutrients to Your Body In An Easy-To-Take Liquid Form. Our Men's Mega Liquid Multivitamin is specially formulated for Men with premium vitamins, minerals, herbs, amino acids, and nutrients that will keep you feeling young and living an active lifestyle.",
+        "scraped_at": "2025-11-17T03:04:20.865781+00:00"
       },
       {
         "company_id": "COMP_008",
         "company_name": "Tropical Oasis",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "product_name": "Kids Liquid Multivitamin Supplement - 16oz",
+        "product_url": "https://www.tropicaloasis.com/products/childrens-premium-multiple-vitamin-with-minerals-16oz",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:04:22.400892+00:00"
       },
       {
-        "company_id": "COMP_009",
-        "company_name": "Naked Juice",
-        "branch_region": "United States",
-        "is_target_market": true
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "product_name": "Joint Complete Premium",
+        "product_url": "https://www.tropicaloasis.com/products/joint-complete-32oz-1",
+        "price": null,
+        "ingredients": null,
+        "description": "Liquid Joint Complete Formula Promotes Optimal Joint Health and Joint Pain Relief",
+        "scraped_at": "2025-11-17T03:04:23.841296+00:00"
       },
       {
-        "company_id": "COMP_009",
-        "company_name": "Naked Juice",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_009",
-        "company_name": "Naked Juice",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_009",
-        "company_name": "Naked Juice",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_010",
-        "company_name": "Coconut Water Company",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_010",
-        "company_name": "Coconut Water Company",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_010",
-        "company_name": "Coconut Water Company",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_010",
-        "company_name": "Coconut Water Company",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_011",
-        "company_name": "Aloe Vera Company",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_011",
-        "company_name": "Aloe Vera Company",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_011",
-        "company_name": "Aloe Vera Company",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_011",
-        "company_name": "Aloe Vera Company",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "company_id": "COMP_008",
+        "company_name": "Tropical Oasis",
+        "product_name": "Biotin for Hair Growth - 5x The Strength - 4 OZ - Tropical Oasis",
+        "product_url": "https://www.tropicaloasis.com/products/biotin-for-hair-growth",
+        "price": null,
+        "ingredients": null,
+        "description": "5x The Strength | 4oz Max Potency Liquid Biotin Drops: Grow hair, Strengthen nails, and get a natural skin glow!",
+        "scraped_at": "2025-11-17T03:04:25.398987+00:00"
       },
       {
         "company_id": "COMP_012",
         "company_name": "Health-Ade Kombucha",
-        "branch_region": "United States",
-        "is_target_market": true
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:13.575290+00:00"
       },
       {
         "company_id": "COMP_012",
         "company_name": "Health-Ade Kombucha",
-        "branch_region": "Canada",
-        "is_target_market": true
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products#MainContent",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:15.030920+00:00"
       },
       {
         "company_id": "COMP_012",
         "company_name": "Health-Ade Kombucha",
-        "branch_region": "Europe",
-        "is_target_market": true
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/collections/shop-kombucha",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:17.308623+00:00"
       },
       {
         "company_id": "COMP_012",
         "company_name": "Health-Ade Kombucha",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/collections/shop-kombucha#MainContent",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:19.616535+00:00"
       },
       {
-        "company_id": "COMP_013",
-        "company_name": "Brew Dr. Kombucha",
-        "branch_region": "United States",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-fan-favorite-variety/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:21.108904+00:00"
       },
       {
-        "company_id": "COMP_013",
-        "company_name": "Brew Dr. Kombucha",
-        "branch_region": "Canada",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-paradise-variety-pack/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:22.608718+00:00"
       },
       {
-        "company_id": "COMP_013",
-        "company_name": "Brew Dr. Kombucha",
-        "branch_region": "Europe",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-ginger-lovers-immunity-pack/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:23.981141+00:00"
       },
       {
-        "company_id": "COMP_013",
-        "company_name": "Brew Dr. Kombucha",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-ginger-lemon/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:25.613915+00:00"
       },
       {
-        "company_id": "COMP_014",
-        "company_name": "Coco & Co.",
-        "branch_region": "United States",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/health-ade-kombucha-sampler/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:27.114664+00:00"
       },
       {
-        "company_id": "COMP_014",
-        "company_name": "Coco & Co.",
-        "branch_region": "Canada",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-cayenne-cleanse/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:28.713922+00:00"
       },
       {
-        "company_id": "COMP_014",
-        "company_name": "Coco & Co.",
-        "branch_region": "Europe",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-passion-fruit-tangerine/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:30.229396+00:00"
       },
       {
-        "company_id": "COMP_014",
-        "company_name": "Coco & Co.",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-bubbly-rose/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:31.631072+00:00"
       },
       {
-        "company_id": "COMP_015",
-        "company_name": "Aloe Vera Juice Co.",
-        "branch_region": "United States",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-pomegranate-blueberry/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:33.212910+00:00"
       },
       {
-        "company_id": "COMP_015",
-        "company_name": "Aloe Vera Juice Co.",
-        "branch_region": "Canada",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-pink-lady-apple/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:34.678019+00:00"
       },
       {
-        "company_id": "COMP_015",
-        "company_name": "Aloe Vera Juice Co.",
-        "branch_region": "Europe",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-blood-orange-carrot-ginger/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:36.195988+00:00"
       },
       {
-        "company_id": "COMP_015",
-        "company_name": "Aloe Vera Juice Co.",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-tropical-pineapple/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:37.671705+00:00"
       },
       {
-        "company_id": "COMP_016",
-        "company_name": "Functional Beverage Company",
-        "branch_region": "United States",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-mint-limeade/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:39.176212+00:00"
       },
       {
-        "company_id": "COMP_016",
-        "company_name": "Functional Beverage Company",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_016",
-        "company_name": "Functional Beverage Company",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_016",
-        "company_name": "Functional Beverage Company",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_017",
-        "company_name": "Pure Coconut Water",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_017",
-        "company_name": "Pure Coconut Water",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_017",
-        "company_name": "Pure Coconut Water",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_017",
-        "company_name": "Pure Coconut Water",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_018",
-        "company_name": "Aloe Vera International",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_018",
-        "company_name": "Aloe Vera International",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_018",
-        "company_name": "Aloe Vera International",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_018",
-        "company_name": "Aloe Vera International",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_019",
-        "company_name": "Tropical Sun Foods",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_019",
-        "company_name": "Tropical Sun Foods",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_019",
-        "company_name": "Tropical Sun Foods",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_019",
-        "company_name": "Tropical Sun Foods",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_020",
-        "company_name": "Coco Joy",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_020",
-        "company_name": "Coco Joy",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_020",
-        "company_name": "Coco Joy",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_020",
-        "company_name": "Coco Joy",
-        "branch_region": "Asia",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_021",
-        "company_name": "Aloe Vera World",
-        "branch_region": "United States",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_021",
-        "company_name": "Aloe Vera World",
-        "branch_region": "Canada",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_021",
-        "company_name": "Aloe Vera World",
-        "branch_region": "Europe",
-        "is_target_market": true
-      },
-      {
-        "company_id": "COMP_021",
-        "company_name": "Aloe Vera World",
-        "branch_region": "Asia",
-        "is_target_market": true
+        "company_id": "COMP_012",
+        "company_name": "Health-Ade Kombucha",
+        "product_name": "Fan Favorite Variety Pack",
+        "product_url": "https://www.health-ade.com/products/kombucha-strawberry-glow/",
+        "price": null,
+        "ingredients": null,
+        "description": "",
+        "scraped_at": "2025-11-17T03:05:40.712430+00:00"
       }
-    ]
+    ],
+    "company_branches": []
   }
 }

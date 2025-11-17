@@ -137,3 +137,10 @@ Internal use only - Babi Corporation
     - Implement simple user login/authentication 
     - Create a basic dashboard UI 
     - Display all companies in a clean, filterable table
+
+
+## Issue
+- remove openai api key in window env
+```
+Remove-Item Env:\OPENAI_API_KEY
+```
