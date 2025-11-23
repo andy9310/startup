@@ -36,7 +36,7 @@ DEFAULT_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
 # ========== Configuration ==========
 # This will be populated by LLM from Brand.md
 PRODUCT_CONFIG = {}
-USER_AGENT = "BABI-Intelligence/1.0 (+contact@babi.com)"
+USER_AGENT = "TRADO-Intelligence"
 
 # ========== LLM Functions ==========
 def call_llm(prompt, provider="openai", model=None):

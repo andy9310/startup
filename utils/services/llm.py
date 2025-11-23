@@ -4,13 +4,14 @@ from typing import Any, Dict, Optional
 
 from langchain_openai import ChatOpenAI, AzureChatOpenAI
 from langchain_core.messages import HumanMessage
-from trado.utils.config.llm import LLMSettings
+from trado.utils.config.llm import settings
+
 # Setup simple logger
 logger = logging.getLogger(__name__)
 
 class BaseAgent:
     def __init__(self, model: Optional[str] = None):
-        self.model_name = model or LLMSettings.LLM_MODEL
+        self.model_name = model or settings.LLM_MODEL
         self.llm = self._initialize_llm()
 
     def _initialize_llm(self):
@@ -20,17 +21,17 @@ class BaseAgent:
             "model_name": self.model_name,
         }
 
-        if LLMSettings.LLM_PROVIDER.lower() == "azure":
+        if settings.LLM_PROVIDER.lower() == "azure":
             return AzureChatOpenAI(
                 azure_deployment=self.model_name, # Azure often uses deployment name as model
-                api_version=LLMSettings.AZURE_OPENAI_API_VERSION,
-                azure_endpoint=LLMSettings.AZURE_OPENAI_ENDPOINT,
-                api_key=LLMSettings.AZURE_OPENAI_API_KEY,
+                api_version=settings.AZURE_OPENAI_API_VERSION,
+                azure_endpoint=settings.AZURE_OPENAI_ENDPOINT,
+                api_key=settings.AZURE_OPENAI_API_KEY,
                 **common_args
             )
         else:
             return ChatOpenAI(
-                api_key=LLMSettings.OPENAI_API_KEY,
+                api_key=settings.OPENAI_API_KEY,
                 **common_args
             )
 
